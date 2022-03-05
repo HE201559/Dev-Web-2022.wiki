@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Degives Florian] | [HE201559] | [Lien US] | [Lien US] 
+[Cotton Victor] | [pseudo] | [Lien US] | [Lien US] 
+[De Susa Ferreira Nuno] | [pseudo] | [Lien US] | [Lien US] 
+[Boulanger-Flémal Jarod] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
