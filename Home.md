@@ -13,12 +13,14 @@ Nom | Pseudo Github | US décrite | US implémentée
 ## Description du projet
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Un ami de Florian lui a expliqué qu'il "gérait" une collection de cartes Pokémons (ici achat et revente)
+Suite à ces paroles, nous avons pensé à créer un site web permettant de simplifier la gestion de collection et calculer en même temps les bénéfices / pertes, si cette collection est dédiée à de l'achat revente. Ce site pourrait regrouper toutes sortes de collections
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node JS
+* Frontend : React
+* Database : ?
 
 ## Site du projet
 
@@ -28,8 +30,8 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/aherZsqA/projetweb-2022)
+* [Gestionnaire de temps]()
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
