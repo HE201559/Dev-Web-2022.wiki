@@ -2,26 +2,38 @@
 
 1. Contexte
 
+Dans le cadre du projet de Développement Web III, nous avons proposé à un client si cela l'intéresserait que nous lui créons un site web permettant la gestion de sa collection de cartes Pokémons. Ce site aurait pour but de pouvoir gérer une quelconque collection ( ici de Pokémons car c'est la collection du client ). Ce site permettrait autant de gérer une collection, que permettre le calcul de gain/perte lors de l'achat revente de tout objet.
+
 2. Présentation du client et de son domaine d'activité
+
+Ce client est un étudiant d'une vingtaine d'années ayant un kot à LLN. Ses études se déroulent en comptabilité.
 
 3. Description du besoin
 
 4. Objectif / valeur ajoutée du projet pour le client
 
+Son besoin était que celui-ci essaye d'améliorer sa collection, mais il fait de l'achat revente de cartes Pokémons. Ce qui implique qu'il faut compter son nombre d'exemplaire afin de ne pas revendre une carte unique, cela implique également de pouvoir compter ses gains / pertes. 
+
 5. Contraintes
+
+Il n'y a pour l'instant pas de contraintes imaginées.
 
 # Contacts avec le client
 
 1. Organisation des interactions
 
+Nous sommes dans la possibilité d'avoir, avec le client, un rendu mensuel si nous le désirons
+
 2. Compte-rendu des contacts avec le client
+
+Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet à celui-ci, afin de lui expliquer en quoi cela consiste.
 
 3. Compte-rendu des contacts avec le client
 
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|  7 février   | Généralités du projet | Acceptation client |
 |              |                       |                    |
 |              |                       |                    |
 
