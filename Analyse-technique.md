@@ -92,7 +92,7 @@ Les fichiers relatifs au backend se trouvent à la racine même du dossier globa
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-Nous allons utiliser Swagger
+Nous allons utiliser Swagger.
 En outil de test, nous utiliserons Postman
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
