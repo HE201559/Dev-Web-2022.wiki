@@ -13,6 +13,8 @@ La partie backend, server.js, se trouve directement à la racine du dossier gest
 
 Les dossiers node module contiennent les modules installés pour le bon fonctionnement de l'application.
 
+Une fois le backend et le frontend fonctionnels, ceux-ci communiqueront via des requêtes (fetch), qui permettront d'afficher les éléments nécessaires pour le fonctionnement du site.
+
 # Backend
 
 **[Technologie choisie]**
