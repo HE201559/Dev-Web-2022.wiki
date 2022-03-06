@@ -93,6 +93,25 @@ C'est le framework frontend de Google basé sur TypeScript utilisé autant pour 
 * Peut faire "lag" les très grosses applications
 
 
+### ViewJS : 
+
+C'est un framework qui combine les meilleurs fonctionnalités d'autres frameworks pour être complet et simple d'utilisation. Il est utilisé autant pour faire des grandes et petites applications web.
+
+#### Avantages : 
+
+* Simple d'apprentissage
+* Documentation détaillée
+* Utilisable autant pour des petites et grosses applications web
+* Syntaxe simple et logique en terme compréhension
+
+
+#### Inconvénients : 
+
+* Ne fournit pas autant de fonctionnalités que React ou Angular
+* Communauté faible, moins simple de trouver une solutions à un problème
+* Beaucoup de documentation en chinois
+
+
 Sources : 
 
 https://angularjs.org/
