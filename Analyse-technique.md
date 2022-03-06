@@ -77,6 +77,8 @@ Sources :
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
+Les fichiers relatifs au backend se trouvent à la racine même du dossier global du projet. Il n'y a pour l'instant que le fichier server.js 
+
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
@@ -90,11 +92,14 @@ Sources :
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
+Nous allons utiliser Swagger
+En outil de test, nous utiliserons Postman
+
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Base de données : [Technologie choisie]
 
-Nous avons choisi d'utiliser MySQL 
+Nous avons choisi d'utiliser MySQL, car premièrement nous avons besoin du coté relationnel pour notre projet. Ensuite, cette base de donnée est actuellement la plus rapide et évolutive. La documentation fournie sur le site officiel est également très large et sa communauté nous permet de résoudre les problèmes éventuelles rapidement.
 
 1. Justification du choix 
 
