@@ -64,7 +64,7 @@ L'interface de la partie collection du site et la base de donnée devront être 
 
 # Découpage en tâches
 
-- Trouver et d’utiliser une api qui permettra de connaître le prix de chaque article.
+- De trouver et d’utiliser une api qui permettra de connaître le prix de chaque article.
 - D’implémentation de ce module dans le module principal du site. Cette api devrait 
 rendre un prix sur basse du nom de l’article
 - De gérer les erreurs qui dans le cas de l’api est que si elle ne trouve rien ou ne 
