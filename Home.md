@@ -66,4 +66,4 @@ Cette configuration nous permet de cibler le travail à faire, à nous situer cl
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Postman pour tester les requêtes API
