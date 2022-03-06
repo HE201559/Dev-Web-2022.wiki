@@ -21,7 +21,6 @@ Nous avons choisi d'utiliser Node JS
 * Documentation large
 * Facilement utilisable avec API Rest
 * Peut gérer un grand nombre de connections simultanées (Asynchrone)
-* 
 
 #### Inconvénients : 
 
@@ -42,23 +41,27 @@ Nous avons choisi d'utiliser Node JS
 * Temps de requête plus long si le nombre est élevé
 
 
+### Symfony
+
 #### Avantages : 
 
-* 
-* 
-* 
-* 
-* 
+* Développé par SensioLabs (Développeurs avec 13 ans d'expérience)
+* Peut être customisé selon les besoins (Full stack / brick by brick / micro framework)
+* Librairies simples à utiliser
+* Riche en fonctionnalités
+
 
 #### Inconvénients : 
 
-* 
-* 
-* 
+* Communauté petite
+* Peu de solutions aux problèmes 
+* Problèmes de performances selon les versions
 
 Sources : 
 * https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js#:~:text=PROXY-,Node.,data%20from%20multiple%20source%20points.
 * https://www.monterail.com/blog/flask-vs-django#:~:text=Why%20is%20Flask%20good%3F,features%20you%20don't%20use.
+* https://www.techcronus.com/blog/reasons-to-use-symfony-framework-with-features-advantages/#:~:text=Symfony%20is%20supported%20by%20SensioLabs,well%20tested%20with%20regular%20updates.
+* https://www.trustradius.com/products/symfony/reviews?qs=pros-and-cons
 
 
 2. Organisation du code
