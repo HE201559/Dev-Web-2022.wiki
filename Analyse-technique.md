@@ -85,10 +85,65 @@ Sources :
 
 # Base de données : [Technologie choisie]
 
+Nous avons choisi d'utiliser MySQL 
 
 1. Justification du choix 
 
-Nous avons choisi d'utiliser MySQL 
+### MySQL : 
+
+MySQL est de nos jours, le système de gestion de base de donnée la plus utilisée, juste derrière Oracle
+
+#### Avantages : 
+
+* Très simple à déployer et utiliser
+* Peut être configurée avec la majorité des langages
+* Sécurité élevée suite aux "couches de données sécurisées" et à l'encryption des mots de passes utilisateurs
+
+#### Inconvénients : 
+
+* Ne supporte pas les bases de données de type réseaux sociaux (Trop relationnel)
+* 
+* 
+
+### MongoDB : 
+
+MongoDB est une base de donnée qui stocke les données dans des documents de type JSON. N'utilisant pas de coté relationnel, chaque table est contenue dans un document n'ayant aucun lien avec un autre. 
+
+#### Avantages : 
+
+* Supporte un très grand nombre de données
+* Stocke les données dans des documents => récupération simple et rapide
+* Equipe de support de bonne qualité
+* Fréquence de déploiement de nouvelles fonctionnalité élevée
+
+#### Inconvénients : 
+
+* N'utilise pas le coté relationnel (n'est pas un désavantage en lui même, mais dans notre cas, oui)
+* Beaucoup plus lent si on veut essayer d'utiliser des aspects du coté relationnel
+
+
+### Oracle 11G : 
+
+Oracle 11G est la base de donnée fournie par Oracle, elle est actuellement la plus utilisée à des fins commerciales professionnelles 
+
+#### Avantages : 
+
+* Beaucoup de fonctionnalités
+* Permet de créer une base de donnée sur mesure en fonction des besoins
+
+#### Inconvénients : 
+
+* Ne supporte pas les bases de données de type réseaux sociaux (Trop relationnel)
+* Redevance pour l'utilisation du programme
+* Demande un apprentissage concret pour l'utiliser d'une manière correcte
+
+Sources : 
+
+* https://www.integrate.io/blog/which-database/
+* https://analyticsinsights.io/mongodb-avantages-inconvenients/
+* https://www.saloninnovationsinc.com/N86xXG1g/
+* http://www.ordinateur.cc/Logiciel/Logiciel-de-base-de-donn%C3%A9es/112879.html#:~:text=Un%20des%20avantages%20potentiels%20de,s'adapter%20%C3%A0%20vos%20besoins.
+
 
 2. Diagrammes
 
