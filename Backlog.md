@@ -12,7 +12,39 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. [En tant que collectionneur et client du site, je veux avoir une idée du prix de chaque objet de ma collection afin de savoir valeur de celle ci. Jarod Boulanger Flémal](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-X-:-En-tant-que-collectionneur-et-client-du-site,-je-veux-avoir-une-id%C3%A9e-du-prix-de-chaque-objet-de--ma-collection-afin-de-savoir-valeur-de-celle-ci.-Jarod-Boulanger-Fl%C3%A9mal) 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+1. En tant que collectionneur, je souhaite pouvoir créer un profil afin de pouvoir créer des bibliothèques.  
+2. En tant que collectionneur, je souhaite pouvoir me connecter à mon profil afin d’avoir accès à mes bibliothèques. 
+3. En tant que collectionneur, je souhaite pouvoir créer une bibliothèque afin de gérer une collection. Florian Degives
+4. En tant que collectionneur, je souhaite pouvoir supprimer une bibliothèque afin de gérer une collection.
+5. En tant que collectionneur, je souhaite pouvoir nommer une bibliothèque afin de me retrouver facilement dans mes collections.
+6. En tant que collectionneur, je souhaite pouvoir ajouter des objets à ma bibliothèque afin de la compléter. Victor Cotton
+7. En tant que collectionneur, je souhaite pouvoir supprimer des objets de ma bibliothèque afin de la tenir à jour. 
+8. En tant que collectionneur, je souhaite pouvoir modifier des objets de ma bibliothèque afin de la tenir à jour.
+9. [En tant que collectionneur et client du site, je veux avoir une idée du prix de chaque objet de ma collection afin de savoir valeur de celle ci. Jarod Boulanger Flémal](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-X-:-En-tant-que-collectionneur-et-client-du-site,-je-veux-avoir-une-id%C3%A9e-du-prix-de-chaque-objet-de--ma-collection-afin-de-savoir-valeur-de-celle-ci.-Jarod-Boulanger-Fl%C3%A9mal) 
+10. En tant que collectionneur, je souhaite pouvoir écrire une ou plusieurs notes à l’aide d’un formulaire lorsque j’ajoute un objet dans ma collection afin d’avoir plus d’informations à son sujet. Nuno De Sousa Fereira
+11. En tant qu’administrateur, je souhaite avoir une liste détaillée de tous les collectionneurs afin d’avoir la possibilité de bannir si des noms sont inappropriés.
+12. En tant qu’administrateur, je souhaite avoir une liste détaillée du nombre d’utilisateurs afin de pouvoir en tirer des statistique.
+13. En tant qu’administrateur, je souhaite avoir une liste détaillée du nombre de bibliothèques afin de pouvoir en tirer des statistiques.
+14. En tant qu’administrateur, je souhaite avoir une liste détaillée du nombre d’objets intégrés à des collections afin de pouvoir en tirer des statistiques.
+15. En tant que collectionneur je souhaite pouvoir avoir accès à une page détaillant toutes mes statistiques afin d’avoir toutes les informations liées à ma collection sous la main. 
+16. En tant que collectionneur, je souhaite pouvoir avoir accès à une page récapitulative de mes bibliothèques afin d’avoir de plus amples informations à propos de mes bibliothèques.
+17. En tant que collectionneur je souhaite pouvoir avoir une page récapitulative des collections d’objets afin de savoir exactement tout ce qui se trouve dans celui-ci. 
+18. En tant que collectionneur je souhaite déplacer les objets de ma collection vers une page ma boutique qui est en public afin d’avoir une page qui puisse être envoyé à de potentiels clients. 
+19. En tant que collectionneur je souhaite pouvoir trier et filtrer facilement les objets de ma collection afin de retrouver/comparer plus facilement certains objets. 
+20. En tant que collectionneur je souhaite pouvoir afficher les derniers ajouts à ma collection afin d’être sûr d’avoir bien ajouté les derniers éléments. 
+21. En tant que collectionneur je souhaite pouvoir facilement changer le statut d’un de mes objets afin de tenir ma collection à jour. 
+22. En tant que collectionneur, je souhaite pouvoir avoir une liste de souhait personnelle afin de cibler mes possibles futures achats. 
+23. En tant que collectionneur je souhaite pouvoir afficher un historique afin de retrouver les objets qui ont été vendu. 
+24. En tant que collectionneur je souhaite pouvoir changer facilement l’image de fond ou la bannière de la page de ma collection afin de savoir différencier plus facilement mes collections. 
+25. En tant que collectionneur je souhaite pouvoir contacter un admin via un formulaire afin de faire part d’un éventuel bug ou d’une possible amélioration. 
+26. En tant qu’admin je souhaite pouvoir afficher les dernières maj sur une page dédié afin de tenir les utilisateurs au courant des changements. 
+27. En tant que collectionneur, je souhaite pouvoir choisir les objets que je veux montrer aux autres utilisateurs afin de garder certain élément de ma collection privés. 
+28. En tant que collectionneur je souhaite décider de mettre mes derniers ajouts en public ou non afin que les autres utilisateurs puissent aussi le voir. 
+29. En tant que collectionneur, je souhaite rendre ma liste des souhaits public afin de rendre les autres collectionneurs au courant de ce que je souhaite. 
+30. En tant que collectionneur, je souhaite avoir un profil afin de partager mes données à d’autres utilisateurs (nom, pays, adresse E-mail, âge, …). Utile ?? 
+
+
+
+ 
+
+
