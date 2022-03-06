@@ -57,6 +57,50 @@ Nous avons choisi d'utiliser React
 
 1. Justification du choix du framework JS
 
+### React : 
+
+C'est une librairie JS créée par Facebook. Il est le framework actuellement le plus téléchargé et le plus utilisé pour la conception de larges sites web. 
+
+#### Avantages : 
+
+* Le framework le plus utilisé et téléchargé actuellement
+* Facilement adaptable au style responsive (approche native)
+* Assez simple d'apprentissage et prise en main rapide
+* Peut modifier des données sans devoir refresh la page à l'aide du state
+* Utilise des components réutilisables
+
+#### Inconvénients : 
+
+* Demande un bon niveau en Javascript
+* Simple à apprendre et prendre en main, mais long à maitriser totalement
+* Demande une compréhension du modèle MVC 
+
+### AngularJS : 
+
+C'est le framework frontend de Google basé sur TypeScript utilisé autant pour des sites web que pour des applications mobiles.
+
+#### Avantages : 
+
+* Le framework utilise une synchronisation constante model/view, ce qui permet d'observer immédiatement les changements visuels
+* Utilise des components réutilisables
+* Grande communauté d'utilisateurs, ce qui permet de régler les problèmes plus rapidement
+
+
+#### Inconvénients : 
+
+* Difficile à apprendre et prendre en main suite à sa large variété de fonctionnalités
+* Complexe et demande beaucoup de temps à maitriser
+* Peut faire "lag" les très grosses applications
+
+
+Sources : 
+
+https://angularjs.org/
+https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs#:~:text=React%20permet%20aux%20d%C3%A9veloppeurs%20de,la%20vue%20du%20mod%C3%A8le%20MVC.
+https://www.monocubed.com/blog/best-front-end-frameworks/#:~:text=The%20most%20popular%20front%2Dend,js%2C%20Backbone.
+https://technostacks.com/blog/best-frontend-frameworks/
+
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
