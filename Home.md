@@ -12,8 +12,10 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Description du projet
 
-Un ami de Florian lui a expliqué qu'il "gérait" une collection de cartes Pokémons (ici achat et revente)
-Suite à ces paroles, nous avons pensé à créer un site web permettant de simplifier la gestion de collection et calculer en même temps les bénéfices / pertes, si cette collection est dédiée à de l'achat revente. Ce site pourrait regrouper toutes sortes de collections. Le public cible est toute personne voulant améliorer et simplifier la gestion d'une quelconque collection.
+### L'exemple ci dessous, est décris sur le thème d'une collection de cartes pokémons, mais il sera possible de créer des collections de tout et n'importe quoi
+
+Un ami de Florian (un étudiant de LLN en comptabilité) lui a expliqué qu'il "gérait" une collection de cartes Pokémons (ici orienté achat et revente)
+Suite à ces paroles, nous avons pensé à créer un site web permettant de simplifier la gestion de collection, donc ajouter, supprimer,  et calculer en même temps les bénéfices / pertes, si cette collection est dédiée à de l'achat revente. Ce site pourrait regrouper toutes sortes de collections. Le public cible est toute personne voulant améliorer et simplifier la gestion d'une quelconque collection.
 
 ## Technologies choisies
 
