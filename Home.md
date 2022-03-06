@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 [Degives Florian] | [HE201559] | [Lien US] | [Lien US] 
 [Cotton Victor] | [pseudo] | [Lien US] | [Lien US] 
 [De Susa Ferreira Nuno] | [pseudo] | [Lien US] | [Lien US] 
-[Boulanger-Flémal Jarod] | [pseudo] | [Lien US] | [Lien US] 
+[Boulanger-Flémal Jarod] | [JarodEphec] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
