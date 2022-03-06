@@ -12,6 +12,36 @@ Nous avons choisi d'utiliser Node JS
 
 1. Justification du choix 
 
+
+### Node JS 
+
+#### Avantages : 
+
+* Utilise Javascript ( lien avec React JS )
+* Documentation large
+* Facilement utilisable avec API Rest
+* Peut gérer un grand nombre de connections simultanées (Asynchrone)
+* 
+
+#### Inconvénients : 
+
+* Peut ne pas fonctionner si consommation CPU trop élevée
+* Utilise trop de ressource si application web avec grosse database relationnelle
+
+
+### Flask
+
+#### Avantages : 
+
+* Testing intégré au framework
+* Léger
+
+#### Inconvénients : 
+
+* Sécurité (modules) développé par d'autres développeurs (pas des développeurs flasks)
+* Temps de requête plus long si le nombre est élevé
+
+
 #### Avantages : 
 
 * 
@@ -26,33 +56,9 @@ Nous avons choisi d'utiliser Node JS
 * 
 * 
 
-#### Avantages : 
-
-* 
-* 
-* 
-* 
-* 
-
-#### Inconvénients : 
-
-* 
-* 
-* 
-
-#### Avantages : 
-
-* 
-* 
-* 
-* 
-* 
-
-#### Inconvénients : 
-
-* 
-* 
-* 
+Sources : 
+* https://www.toptal.com/nodejs/why-the-hell-would-i-use-node-js#:~:text=PROXY-,Node.,data%20from%20multiple%20source%20points.
+* https://www.monterail.com/blog/flask-vs-django#:~:text=Why%20is%20Flask%20good%3F,features%20you%20don't%20use.
 
 
 2. Organisation du code
@@ -150,10 +156,10 @@ C'est un framework qui combine les meilleurs fonctionnalités d'autres framework
 
 Sources : 
 
-https://angularjs.org/
-https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs#:~:text=React%20permet%20aux%20d%C3%A9veloppeurs%20de,la%20vue%20du%20mod%C3%A8le%20MVC.
-https://www.monocubed.com/blog/best-front-end-frameworks/#:~:text=The%20most%20popular%20front%2Dend,js%2C%20Backbone.
-https://technostacks.com/blog/best-frontend-frameworks/
+* https://angularjs.org/
+* https://ibracilinks.com/blog/quest-ce-que-reactjs-et-pourquoi-devrions-nous-utiliser-reactjs#:~:text=React%20permet%20aux%20d%C3%A9veloppeurs%20de,la%20vue%20du%20mod%C3%A8le%20MVC.
+* https://www.monocubed.com/blog/best-front-end-frameworks/#:~:text=The%20most%20popular%20front%2Dend,js%2C%20Backbone.
+* https://technostacks.com/blog/best-frontend-frameworks/
 
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
