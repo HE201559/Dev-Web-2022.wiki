@@ -245,6 +245,8 @@ Sources :
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
+L'entièreté du frontend du site se trouve dans le dossier client. Dans ce dossier, se trouve le dossier src, qui va contenir des sous dossiers (par exemple img, components). Ces sous dossiers seront les filaments, les pages de notre site, qui une fois mis ensemble, formeront notre site web.
+
 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
