@@ -70,7 +70,8 @@ Cette configuration nous permet de cibler le travail à faire, à nous situer cl
 ## Gestionnaire de tâches
 
 Nous utilisons Clockify en tant que gestionnaire de temps
+Cet outil nous permettra de connaître le temps global passé sur le projet, mais également le temps demandé par tâche / US.
 
 ## Autres outils
 
-Postman pour tester les requêtes API
+Postman pour tester les requêtes API.
