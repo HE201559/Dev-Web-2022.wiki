@@ -17,7 +17,7 @@
 3. [En tant que collectionneur, je souhaite pouvoir créer une bibliothèque afin de gérer une collection. Florian Degives](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 4. En tant que collectionneur, je souhaite pouvoir supprimer une bibliothèque afin de gérer une collection.
 5. En tant que collectionneur, je souhaite pouvoir nommer une bibliothèque afin de me retrouver facilement dans mes collections.
-6. En tant que collectionneur, je souhaite pouvoir ajouter des objets à ma bibliothèque afin de la compléter. Victor Cotton
+6. [En tant que collectionneur, je souhaite pouvoir ajouter des objets à ma bibliothèque afin de la compléter. Victor Cotton](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton)
 7. En tant que collectionneur, je souhaite pouvoir supprimer des objets de ma bibliothèque afin de la tenir à jour. 
 8. En tant que collectionneur, je souhaite pouvoir modifier des objets de ma bibliothèque afin de la tenir à jour.
 9. [En tant que collectionneur et client du site, je veux avoir une idée du prix de chaque objet de ma collection afin de savoir valeur de celle ci. Jarod Boulanger Flémal](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-X-:-En-tant-que-collectionneur-et-client-du-site,-je-veux-avoir-une-id%C3%A9e-du-prix-de-chaque-objet-de--ma-collection-afin-de-savoir-valeur-de-celle-ci.-Jarod-Boulanger-Fl%C3%A9mal) 
