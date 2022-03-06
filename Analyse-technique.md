@@ -2,9 +2,16 @@
 
 [Schéma représentant l'architecture de l'application Web]
 
-(<a href="https://imgbb.com/"><img src="https://i.ibb.co/7gH5YG2/archio.png" alt="archio" border="0"></a>)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7gH5YG2/archio.png" alt="archio" border="0"></a>
 
 [Explication textuelle du schéma]
+
+Le dossier gestionnaire est le dossier général qui va contenir l'entièreté du projet.
+Le sous dossier client, est le dossier qui va contenir tout l'aspect frontend du site, il contient un dossier src, qui va contenir tous les components qui seront créer durant le projet.
+
+La partie backend, server.js, se trouve directement à la racine du dossier gestionnaire. 
+
+Les dossiers node module contiennent les modules installés pour le bon fonctionnement de l'application.
 
 # Backend
 
