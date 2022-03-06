@@ -85,7 +85,10 @@ Sources :
 
 # Base de données : [Technologie choisie]
 
+
 1. Justification du choix 
+
+Nous avons choisi d'utiliser MySQL 
 
 2. Diagrammes
 
