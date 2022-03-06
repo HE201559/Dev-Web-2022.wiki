@@ -8,7 +8,7 @@
 
 **[Technologie choisie]**
 
-Nous avons choisi d'utiliser Node JS
+Nous avons choisi d'utiliser Node JS, car celui-ci va nous permettre de gérer le grand nombre de requêtes et donc améliorer les performances du site. Il va également être utile grâce à l'intégration simple d'une API Rest à notre code. L'utilisation d'un framework en JS permettra également d'avoir des "switchs" plus simple entre la syntaxe frontend et backend
 
 1. Justification du choix 
 
