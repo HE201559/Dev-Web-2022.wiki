@@ -19,7 +19,7 @@ Suite à ces paroles, nous avons pensé à créer un site web permettant de simp
 
 * Backend : Node JS
 * Frontend : React
-* Database : ?
+* Database : MySQL
 
 ## Site du projet
 
@@ -36,7 +36,7 @@ Suite à ces paroles, nous avons pensé à créer un site web permettant de simp
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...] 
 
 
 # Outils utilisés
