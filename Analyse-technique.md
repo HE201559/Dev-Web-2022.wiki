@@ -15,6 +15,9 @@ Les dossiers node module contiennent les modules installés pour le bon fonction
 
 Une fois le backend et le frontend fonctionnels, ceux-ci communiqueront via des requêtes (fetch GET/POST/UPDATE), qui permettront de mettre à jour les informations demandées/nécessaires pour la demande du client.
 
+Exemple : Un client souhaite ajouter une carte Pokémon à sa collection, il clique sur le bouton "Ajouter un objet", il rempli le formulaire avec les données qu'il souhaite (nom, date, image,...). Au moment de la validation, une requête est ici envoyée vers le serveur, à l'aide d'un fetch POST, ce qui va permettre d'envoyer les données dans la database.
+Une fois les données envoyées, un update du frontend sera fait automatiquement et la nouvelle carte pourra apparaître.
+
 # Backend
 
 **[Technologie choisie]**
