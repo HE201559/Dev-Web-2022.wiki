@@ -39,18 +39,30 @@ Le public cible de notre site est très vaste, il regroupe toute personne voulan
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...] 
+Pour l'instant, nous nous regroupons sur Teams une fois par semaine afin d'évaluer l'avancement de chacun et travailler ensemble sur le projet. Par la suite, nous modifierons cette méthode de travail si nous en avons besoin.
 
 
 # Outils utilisés
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Une fois le code du site débuté, nous créerons une branche par US afin d'élargir l'espace de travail au maximum pour que le merge vers la branche principale ne soit pas trop conséquent. Cela permettra également de cibler plus facilement le travail et l'avancement du projet.
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous utilisons Trello. 
+Nous avons pour l'instant plusieurs listes : 
+
+- A faire
+- A faire pour le prochain coaching
+- En réalisation
+- Fait pour le prochain coaching
+- En test
+- A merge
+- Implémenté
+
+Cette configuration nous permet de cibler le travail à faire, à nous situer clairement par rapport au coaching suivant et également de savoir l'avancement concret du projet suite aux fonctionnalités terminées / implémentées.
+
 
 ## Autres outils
 
