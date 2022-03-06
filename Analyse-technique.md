@@ -98,12 +98,13 @@ MySQL est de nos jours, le système de gestion de base de donnée la plus utilis
 * Très simple à déployer et utiliser
 * Peut être configurée avec la majorité des langages
 * Sécurité élevée suite aux "couches de données sécurisées" et à l'encryption des mots de passes utilisateurs
+* La plus rapide et évolutive des base de données actuelles
 
 #### Inconvénients : 
 
 * Ne supporte pas les bases de données de type réseaux sociaux (Trop relationnel)
-* 
-* 
+* Limité dans les fonctionnalités (voir les jointures)
+* Possédé par Oracle
 
 ### MongoDB : 
 
@@ -143,6 +144,7 @@ Sources :
 * https://analyticsinsights.io/mongodb-avantages-inconvenients/
 * https://www.saloninnovationsinc.com/N86xXG1g/
 * http://www.ordinateur.cc/Logiciel/Logiciel-de-base-de-donn%C3%A9es/112879.html#:~:text=Un%20des%20avantages%20potentiels%20de,s'adapter%20%C3%A0%20vos%20besoins.
+* https://askcodez.com/les-inconvenients-de-mysql-par-rapport-a-dautres-bases-de-donnees.html
 
 
 2. Diagrammes
