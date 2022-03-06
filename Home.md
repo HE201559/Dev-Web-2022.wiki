@@ -39,7 +39,9 @@ Le public cible de notre site est très vaste, il regroupe toute personne voulan
 
 # Organisation du groupe
 
-Pour l'instant, nous nous regroupons sur Teams une fois par semaine afin d'évaluer l'avancement de chacun et travailler ensemble sur le projet. Par la suite, nous modifierons cette méthode de travail si nous en avons besoin.
+Pour l'instant, nous nous regroupons sur Teams une fois par semaine (samedi après-midi ou dimanche après-midi en fonction des disponibilités) afin d'évaluer l'avancement de chacun et travailler ensemble sur le projet. Par la suite, nous modifierons cette méthode de travail si nous en avons besoin.
+
+Pour le reste du travail, nous travaillons pour l'instant chacun de notre coté. Nous verrons par la suite s'il est nécessaire de mettre en place des séances en groupe pour la motivation de chacun
 
 
 # Outils utilisés
