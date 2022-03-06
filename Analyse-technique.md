@@ -12,13 +12,48 @@ Nous avons choisi d'utiliser Node JS
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+#### Avantages : 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+* 
+* 
+* 
+* 
+* 
+
+#### Inconvénients : 
+
+* 
+* 
+* 
+
+#### Avantages : 
+
+* 
+* 
+* 
+* 
+* 
+
+#### Inconvénients : 
+
+* 
+* 
+* 
+
+#### Avantages : 
+
+* 
+* 
+* 
+* 
+* 
+
+#### Inconvénients : 
+
+* 
+* 
+* 
+
 
 2. Organisation du code
 
@@ -57,13 +92,14 @@ Nous avons choisi d'utiliser React
 
 1. Justification du choix du framework JS
 
+Nous avons choisi d'utiliser React car les components et le state seront des fonctionnalités utiles pour notre application. Une raison supplémentaire et le simple fait qu'il soit le framework le plus utilisé actuellement. Ce qui indirectement, amène une source de documentation et de résolution de problèmes très vaste. React est également utile car celui-ci se combine bien avec un framework css tel que boostrap ou sass.
+
 ### React : 
 
 C'est une librairie JS créée par Facebook. Il est le framework actuellement le plus téléchargé et le plus utilisé pour la conception de larges sites web. 
 
 #### Avantages : 
 
-* Le framework le plus utilisé et téléchargé actuellement
 * Facilement adaptable au style responsive (approche native)
 * Assez simple d'apprentissage et prise en main rapide
 * Peut modifier des données sans devoir refresh la page à l'aide du state
