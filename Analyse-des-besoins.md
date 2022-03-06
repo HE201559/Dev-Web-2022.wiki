@@ -39,7 +39,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/Backlog)
 
 # Conception de l'UI
 
