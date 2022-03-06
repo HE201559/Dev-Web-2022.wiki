@@ -50,6 +50,8 @@ Pour le reste du travail, nous travaillons pour l'instant chacun de notre coté.
 
 Une fois le code du site débuté, nous créerons une branche par US afin d'élargir l'espace de travail au maximum pour que le merge vers la branche principale ne soit pas trop conséquent. Cela permettra également de cibler plus facilement le travail et l'avancement du projet.
 
+En éditeur de texte, nous utilisons VSCode, qui permet une liaison rapide avec notre Github et des push/pull simple
+
 ## Gestionnaire de tâches
 
 Nous utilisons Trello. 
