@@ -2,6 +2,8 @@
 
 [Schéma représentant l'architecture de l'application Web]
 
+![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/7gH5YG2/archio.png" alt="archio" border="0"></a>)
+
 [Explication textuelle du schéma]
 
 # Backend
