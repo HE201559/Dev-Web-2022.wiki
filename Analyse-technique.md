@@ -105,7 +105,7 @@ Nous avons choisi d'utiliser MySQL, car premièrement nous avons besoin du coté
 
 ### MySQL : 
 
-MySQL est de nos jours, le système de gestion de base de donnée la plus utilisée, juste derrière Oracle
+MySQL est de nos jours, le système de gestion de base de donnée la plus utilisée, juste derrière Oracle 11G
 
 #### Avantages : 
 
