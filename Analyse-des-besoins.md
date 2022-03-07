@@ -10,7 +10,7 @@ Ce client est un étudiant d'une vingtaine d'années ayant un kot à LLN. Ses é
 
 3. Description du besoin
 
-Il est assez simple de gérer une collection lorsque celle-ci se compose de quelques objets, mais lorsqu'il y en a des centaines, c'est beaucoup plus compliqué. Notre client a besoin, d'une application web lui permettant d'optimiser sa gestion de collection, autant pour la partie stockage, que pour la partie achat/revente.
+Il est assez simple de gérer une collection lorsque celle-ci se compose de quelques objets, mais lorsqu'il y en a des centaines, c'est beaucoup plus compliqué. Notre client a besoin, d'une application web lui permettant d'optimiser sa gestion de collection, autant pour la partie stockage à grande échelle, que pour la partie achat/revente.
 
 4. Objectif / valeur ajoutée du projet pour le client
 
