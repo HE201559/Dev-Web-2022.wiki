@@ -10,7 +10,7 @@ Le but de cette fonctionnalité est de permettre à un utilisateur, une fois con
 
 Pour plus d'explications, j'intègre ci-dessous une maquette représentant cette fonctionnalité.
 
-      <a href="https://imgbb.com/"><img src="https://i.ibb.co/7Q8YGQq/maquette.png" alt="maquette" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7Q8YGQq/maquette.png" alt="maquette" border="0"></a>
 
 Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà créées. Le petit " + " à coté est le bouton sur lequel l'utilisateur devra cliquer afin d'ajouter une bibliothèque.
 
