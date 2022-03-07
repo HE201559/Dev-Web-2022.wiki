@@ -217,7 +217,7 @@ C'est le framework frontend de Google basé sur TypeScript utilisé autant pour 
 * Peut faire "lag" les très grosses applications
 
 
-### ViewJS : 
+### VueJS : 
 
 C'est un framework qui combine les meilleurs fonctionnalités d'autres frameworks pour être complet et simple d'utilisation. Il est utilisé autant pour faire des grandes et petites applications web.
 
