@@ -4,12 +4,27 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+En tant qu’utilisateur connecté à la plateforme, je souhaite pouvoir ajouter un objet dans une bibliothèque afin de remplir d’éléments ma collection. 
+
+L’intégration de cette UserStory nécessite l’existence de bibliothèque sur la plateforme (US3). Elle complétera donc celle-ci en rendant fonctionnel le référencement d’objets.
+
+
+L’ajout d’objet se fera via plusieurs champs :
+Nom objet - Description - Date d’achat - Prix - Photo
+A noter que l’affichage du prix sera dynamique et s’imbrique avec la US3.
+
+L’action d’ajout se fera via un bouton « + » au sein d’une bibliothèque. Au clic, le tableau permettant l’ajout d’un objet apparaît alors. 
+
+Les objets et données relatives à ceux-ci seront stockés en base de données. Des échanges et mise en place de route avec l’API sont donc à prévoir.
+
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Lorsque je clique sur le bouton “+”, le tableau d’ajout apparaît en haut de page
+* Lorsque j’ai fini de compléter les différents champs, je peux cliquer sur le bouton “ajout”
+* Lorsque je clique sur le bouton “ajout”, les données sont envoyées sur la base de données 
+
 
 ## Validations fonctionnelles spécifiques à la US
 
