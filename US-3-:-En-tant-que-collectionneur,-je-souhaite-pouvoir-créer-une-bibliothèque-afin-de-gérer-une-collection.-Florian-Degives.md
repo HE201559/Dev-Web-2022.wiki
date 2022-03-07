@@ -80,7 +80,7 @@ La création de profil et la connexion est obligatoire avant de pouvoir intégre
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Les endpoints ne sont pas encore définis. Il faudra néanmoins un endpoint POST afin d'envoyer les informations du formulaire dans la DB, ainsi qu'un GET afin de récupérer les bibliothèques d'un collectionneur pour l'affichage des onglets
 
 ## Librairies
 
@@ -99,6 +99,8 @@ Cette US utilisera la DB en écriture. Les informations que le collectionneur in
 * Création du model / controller de création
 * Création du fetch correspondant à l'envoi des données réceptionnées dans le state dans la DB à l'endroit voulu
 * Test de l'envoi des données vers la DB
+* Création du fetch correspondant à la récupération des données de la table des bibliothèques liée à un profil afin d'afficher les onglets de 
+bibliothèques
 * Test de l'affichage de la nouvelle bibliothèque crée
 
 
