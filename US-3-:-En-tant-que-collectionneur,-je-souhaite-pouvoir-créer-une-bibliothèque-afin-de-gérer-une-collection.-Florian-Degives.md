@@ -101,7 +101,8 @@ Cette US utilisera la DB en écriture. Les informations que le collectionneur in
 * Test de l'envoi des données vers la DB
 * Création du fetch correspondant à la récupération des données de la table des bibliothèques liée à un profil afin d'afficher les onglets de 
 bibliothèques
-* Test de l'affichage de la nouvelle bibliothèque crée
+* Test de l'affichage de l'onglet de la nouvelle bibliothèque crée
+* Test de l'accès via l'onglet de la nouvelle bibliothèque crée à cette bibliothèque
 
 
 + Estimation du temps de réalisation (Pas encore évalué)
