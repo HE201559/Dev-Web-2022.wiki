@@ -12,14 +12,27 @@ Pour plus d'explications, j'intègre ci-dessous une maquette représentant cette
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7Q8YGQq/maquette.png" alt="maquette" border="0"></a>
 
-Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà créées. Le petit " + " à coté est le bouton sur lequel l'utilisateur devra cliquer afin d'ajouter une bibliothèque.
+Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà créées, ces noms seront remplacés par les noms choisi par l'utilisateur au moment de la création de la bibliothèque. Le petit " + " à coté est le bouton sur lequel l'utilisateur devra cliquer afin d'ajouter une bibliothèque. Cette page sera visible sur la page d'accueil post connexion. Sans cette connexion, l'utilisateur n'a aucun accès à ses bibliothèques car chacune d'elles sont liées au profil de l'utilisateur
 
 Une fois cliqué, voici à quoi ressemblera le formulaire d'ajout de bibliothèque 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/rHcCBQh/maquetteform.png" alt="maquetteform" border="0"></a>
 
-L'utilisa
+L'utilisateur pourra donc remplir ce formulaire afin d'intégrer les informations nécessaires à la création d'une bibliothèque. Une fois terminé, il pourra appuyer sur le bouton "Créer" afin de créer cette bibliothèque. 
+
+
 # Critères d'acceptation
+
+Cette US sera fonctionnelle et validée, si et seulement si : 
+
+* L'onglet " + " qui correspond au bouton d'ajout de bibliothèque est visible et fonctionnel
+* L'utilisateur a accès au formulaire pour insérer les informations lors du clic sur le " + " cité dans le critère précédent
+* L'utilisateur a la possibilité de cliquer sur le bouton de création de bibliothèque une fois les informations remplies
+* La nouvelle bibliothèque est bien crée au clic sur le bouton de création
+* La nouvelle bibliothèque est visible à l'emplacement " B1 " (B1 est un exemple) comme sur la première maquette
+* " B1 " correspond bien au nom de la bibliothèque que l'utilisateur aura choisi dans le formulaire de création
+* L'utilisateur a bien accès à sa bibliothèque au moment du clic sur "B1"
+
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
 
