@@ -18,7 +18,7 @@ Son besoin était que celui-ci essaye d'améliorer sa collection, mais il fait d
 
 5. Contraintes
 
-Il n'y a pour l'instant pas de contraintes imaginées.
+L'utilisation du site doit être simple, intuitif. On doit également pouvoir s'y retrouver facilement si un client a un grand nombre de collections ou objets dans une collection. Graphiquement parlant, le site n'a pas de contraintes.
 
 # Contacts avec le client
 
@@ -52,5 +52,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+
+La seule contrainte graphique est que l'ergonomie du site doit pousser celui-ci à être simple d'utilisation. Au niveau des couleurs, le site doit être un site vivant, mais professionnel.
 
 
