@@ -21,7 +21,7 @@ Le public cible de notre site est très vaste, il regroupe toute personne voulan
 ## Technologies choisies
 
 * Backend : Node JS
-* Frontend : React
+* Frontend : React / SASS
 * Database : MySQL
 
 ## Site du projet
