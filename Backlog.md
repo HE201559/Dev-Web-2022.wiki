@@ -38,10 +38,11 @@
 24. En tant que collectionneur je souhaite pouvoir changer facilement l’image de fond ou la bannière de la page de ma collection afin de savoir différencier plus facilement mes collections. 
 25. En tant que collectionneur je souhaite pouvoir contacter un admin via un formulaire afin de faire part d’un éventuel bug ou d’une possible amélioration. 
 26. En tant qu’admin je souhaite pouvoir afficher les dernières maj sur une page dédié afin de tenir les utilisateurs au courant des changements. 
-27. En tant que collectionneur, je souhaite pouvoir choisir les objets que je veux montrer aux autres utilisateurs afin de garder certain élément de ma collection privés. 
-28. En tant que collectionneur je souhaite décider de mettre mes derniers ajouts en public ou non afin que les autres utilisateurs puissent aussi le voir. 
-29. En tant que collectionneur, je souhaite rendre ma liste des souhaits public afin de rendre les autres collectionneurs au courant de ce que je souhaite. 
-30. En tant que collectionneur, je souhaite avoir un profil afin de partager mes données à d’autres utilisateurs (nom, pays, adresse E-mail, âge, …). Utile ?? 
+27. En tant que collectionneur, je souhaite pouvoir partager une collection via un lien clickable qui redirigera l'autre personne vers cette même collection.
+28. En tant que collectionneur, je souhaite pouvoir choisir les objets que je veux montrer aux autres utilisateurs afin de garder certain élément de ma collection privés. 
+29. En tant que collectionneur je souhaite décider de mettre mes derniers ajouts en public ou non afin que les autres utilisateurs puissent aussi le voir. 
+30. En tant que collectionneur, je souhaite rendre ma liste des souhaits public afin de rendre les autres collectionneurs au courant de ce que je souhaite. 
+31. En tant que collectionneur, je souhaite avoir un profil afin de partager mes données à d’autres utilisateurs (nom, pays, adresse E-mail, âge, …). Utile ?? 
 
 
 
