@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[Degives Florian] | [HE201559] | [Lien US](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives) | [Lien US] 
-[Cotton Victor] | [vict198] | [Lien US](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton) | [Lien US] 
-[De Sousa Ferreira Nuno] | [NunoDSF] | [Lien US](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-10-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-%C3%A9crire-une-ou-plusieurs-notes-%C3%A0-l%E2%80%99aide-d%E2%80%99un-formulaire-lorsque-j%E2%80%99ajoute-un-objet-dans-ma-collection-afin-d%E2%80%99avoir-plus-d%E2%80%99informations-%C3%A0-son-sujet.-Nuno-De-Sousa-Fereira) | [Lien US] 
-[Boulanger-Flémal Jarod] | [JarodEphec] | [Lien US](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-X-:-En-tant-que-collectionneur-et-client-du-site,-je-veux-avoir-une-id%C3%A9e-du-prix-de-chaque-objet-de--ma-collection-afin-de-savoir-valeur-de-celle-ci.-Jarod-Boulanger-Fl%C3%A9mal) | [Lien US] 
+[Degives Florian] | [HE201559] | [US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives) | [Lien US] 
+[Cotton Victor] | [vict198] | [US 6](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton) | [Lien US] 
+[De Sousa Ferreira Nuno] | [NunoDSF] | [US 10](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-10-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-%C3%A9crire-une-ou-plusieurs-notes-%C3%A0-l%E2%80%99aide-d%E2%80%99un-formulaire-lorsque-j%E2%80%99ajoute-un-objet-dans-ma-collection-afin-d%E2%80%99avoir-plus-d%E2%80%99informations-%C3%A0-son-sujet.-Nuno-De-Sousa-Fereira) | [Lien US] 
+[Boulanger-Flémal Jarod] | [JarodEphec] | [US 9](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-X-:-En-tant-que-collectionneur-et-client-du-site,-je-veux-avoir-une-id%C3%A9e-du-prix-de-chaque-objet-de--ma-collection-afin-de-savoir-valeur-de-celle-ci.-Jarod-Boulanger-Fl%C3%A9mal) | [Lien US] 
 
 
 ## Description du projet
