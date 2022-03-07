@@ -42,7 +42,7 @@
 28. En tant que collectionneur, je souhaite pouvoir choisir les objets que je veux montrer aux autres utilisateurs afin de garder certain élément de ma collection privés. 
 29. En tant que collectionneur je souhaite décider de mettre mes derniers ajouts en public ou non afin que les autres utilisateurs puissent aussi le voir. 
 30. En tant que collectionneur, je souhaite rendre ma liste des souhaits public afin de rendre les autres collectionneurs au courant de ce que je souhaite. 
-31. En tant que collectionneur, je souhaite avoir un profil afin de partager mes données à d’autres utilisateurs (nom, pays, adresse E-mail, âge, …). Utile ?? 
+
 
 
 
