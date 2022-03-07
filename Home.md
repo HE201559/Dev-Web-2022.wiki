@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[Degives Florian] | [HE201559] | [Lien US] | [Lien US] 
+[Degives Florian] | [HE201559] | [Lien US](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives) | [Lien US] 
 [Cotton Victor] | [vict198] | [Lien US] | [Lien US] 
 [De Sousa Ferreira Nuno] | [NunoDSF] | [Lien US] | [Lien US] 
 [Boulanger-Flémal Jarod] | [JarodEphec] | [Lien US] | [Lien US] 
