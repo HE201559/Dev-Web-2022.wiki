@@ -58,7 +58,7 @@ Par ex :
 
 ## Maquettes
 
-![Maquette US6](https://ibb.co/PgRTQPL)
+![Maquette US6](https://i.ibb.co/GRXsT86/Maquette-US6.png)
 
 # Dépendances techniques
 
