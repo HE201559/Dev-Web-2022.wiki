@@ -58,7 +58,7 @@ Par ex :
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![Maquette US6](https://ibb.co/PgRTQPL)
 
 # Dépendances techniques
 
