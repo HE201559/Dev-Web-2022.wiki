@@ -16,9 +16,9 @@ Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà cré
 
 Une fois cliqué, voici à quoi ressemblera le formulaire d'ajout de bibliothèque 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/kxdg41P/maquetteform.png" alt="maquetteform" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/rHcCBQh/maquetteform.png" alt="maquetteform" border="0"></a>
 
-
+L'utilisa
 # Critères d'acceptation
 
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
