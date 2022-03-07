@@ -67,7 +67,7 @@ Nous avons pour l'instant plusieurs listes :
 
 Cette configuration nous permet de cibler le travail à faire, à nous situer clairement par rapport au coaching suivant et également de savoir l'avancement concret du projet suite aux fonctionnalités terminées / implémentées.
 
-## Gestionnaire de tâches
+## Gestionnaire de temps
 
 Nous utilisons Clockify en tant que gestionnaire de temps
 Cet outil nous permettra de connaître le temps global passé sur le projet, mais également le temps demandé par tâche / US.
