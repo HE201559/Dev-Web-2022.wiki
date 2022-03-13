@@ -65,8 +65,9 @@ La DB sera suscitée en lecture et écriture dans une table sécuriser pour la c
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Mettre en place la DB
+- Créer une page inscription
+- Gérer la sécurité
+ 
 
-+ Estimation du temps de réalisation
+Tout ceci devrait prendre 20 heures.
