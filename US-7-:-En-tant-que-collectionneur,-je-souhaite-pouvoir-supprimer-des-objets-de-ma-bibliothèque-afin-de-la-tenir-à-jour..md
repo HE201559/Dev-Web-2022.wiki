@@ -6,6 +6,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 [Explication détaillée de la fonctionnalité]
 
+Cette fonctionnalité permet à un utilisateur connecté de facilement supprimer un objet qui a été vendu ou pour toutes autres raison possibles.
+Dans la barre de chaque objet, se trouvera un petit icône rouge en forme de croix permettant la suppression de cet objet.
+Si on clique dessus, une fenêtre pop-up apparaîtra afin de demander si l'utilisateur est sur de vouloir supprimer cet objet.
 
 # Critères d'acceptation
 
@@ -13,13 +16,9 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Le bouton est présent et fonctionnel.
+* La fenêtre pop-up apparaît et est fonctionnel lors du clique du bouton.
+* L'objet disparaît de la collection. 
 
 ## Validations génériques
 
