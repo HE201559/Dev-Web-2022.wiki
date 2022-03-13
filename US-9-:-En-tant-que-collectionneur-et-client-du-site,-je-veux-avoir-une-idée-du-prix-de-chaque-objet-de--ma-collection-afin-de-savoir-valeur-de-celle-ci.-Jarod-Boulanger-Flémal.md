@@ -10,7 +10,9 @@ objet de sa collection et de se faire une idée de sa valeur globale.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+*L'élément prix sera visible dans le menu item.
+*Le prix sera afficher automatiquement.
+*Les prix seront cohérent par apport au prix du marché. 
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -52,20 +54,20 @@ L'interface de la partie collection du site et la base de donnée devront être 
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Normalement aucun.
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera seulement la bibliothèque React.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Normalement aucun sauf si l'on se rend compte qu'il serait meilleur de stocker les résultat dans notre db, dans ce cas il utiliserai la db en écriture et lecture. 
 
 # Découpage en tâches
 
 - De trouver et d’utiliser une api qui permettra de connaître le prix de chaque article.
-- D’implémentation de ce module dans le module principal du site. Cette api devrait 
+- L’implémentation de ce module dans le module principal du site. Cette api devrait 
 rendre un prix sur basse du nom de l’article
 - De gérer les erreurs qui dans le cas de l’api est que si elle ne trouve rien ou ne 
 fonctionne pas (exemple : time out), « pas de valeur de référence trouver » sera 
