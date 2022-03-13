@@ -15,7 +15,7 @@ Une simple page de connexion avec une case "Nom d'utilisateur/E-mail" et une cas
 
 * Lorsque l'utilisateur déjà inscrit click sur le bouton "connexion", il aura alors accès a son compte (bibliothèque de collection)
 * La connexion doit être sécurisé
-* Un catcha doit être implémenté pour éviter le spam
+* Un captcha doit être implémenté pour éviter le spam
  
 
 ## Validations génériques
@@ -46,11 +46,11 @@ Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors 
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Une page HTML de base et un accès a la DB.
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Les endpoints ne sont pas encore définis. Il faudra néanmoins un endpoint POST afin d'envoyer les informations du formulaire dans la DB, ainsi qu'un GET afin de récupérer les bibliothèques d'un collectionneur pour l'affichage des onglets.
 
 ## Librairies
 
@@ -58,12 +58,12 @@ Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors 
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La DB sera suscitée en lecture et écriture dans une table sécuriser pour la connexion.
 
 # Découpage en tâches
+* Mettre en place la DB
+* Créer la page de connexion
+* Gérer la sécurité (mot de passe crypter, captcha)
 
-- Tâche 1
-- Tâche 2
-... 
 
-+ Estimation du temps de réalisation
++ Tout ceci devrait prendre 10 heures.
