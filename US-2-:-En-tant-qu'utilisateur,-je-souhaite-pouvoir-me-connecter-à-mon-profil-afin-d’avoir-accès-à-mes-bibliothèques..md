@@ -40,7 +40,7 @@ Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors 
 
 ## Maquettes
 
-![image](https://user-images.githubusercontent.com/92374656/158061097-2efe8ceb-ad5f-45ed-a165-b9280260698e.png)
+![image](https://user-images.githubusercontent.com/92374656/158074625-0e5b734c-67fc-4a2e-935c-2374e04a5f27.png)
 
 # Dépendances techniques
 
