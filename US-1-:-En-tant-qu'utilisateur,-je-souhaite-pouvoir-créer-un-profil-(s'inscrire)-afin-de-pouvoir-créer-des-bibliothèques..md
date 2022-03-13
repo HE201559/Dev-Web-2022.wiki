@@ -4,7 +4,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-Le but est que l'utilisateur enregistré puisse se connecter a son propre compte. L'utilisateur enregistré pourra donc avoir accès a sa propre bibliothèque, pour y ajouter des objets comme en supprimer. 
+Le but est que l'utilisateur enregistré puisse se connecter a son propre compte en y introduisant ces informations personnel . L'utilisateur enregistré pourra donc avoir accès a sa propre bibliothèque, pour y ajouter des objets comme en supprimer. 
 
 
 # Critères d'acceptation
@@ -13,13 +13,11 @@ Le but est que l'utilisateur enregistré puisse se connecter a son propre compte
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
 * Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
 
 * Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
     - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
     - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
@@ -39,7 +37,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors invité a s'enregistrer.
 
 ## Maquettes
 
@@ -49,11 +47,11 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Une page HTML de base et un accès a la DB.
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Les endpoints ne sont pas encore définis. Il faudra néanmoins un endpoint POST afin d'envoyer les informations du formulaire dans la DB, ainsi qu'un GET afin de récupérer les bibliothèques d'un collectionneur pour l'affichage des onglets.
 
 ## Librairies
 
@@ -61,7 +59,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La DB sera suscitée en lecture et écriture dans une table sécuriser pour la connexion.
 
 # Découpage en tâches
 
