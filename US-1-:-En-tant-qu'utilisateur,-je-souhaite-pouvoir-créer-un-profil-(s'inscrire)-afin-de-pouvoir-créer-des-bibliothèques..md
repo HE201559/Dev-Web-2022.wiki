@@ -4,7 +4,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Le but est que l'utilisateur enregistré puisse se connecter a son propre compte. L'utilisateur enregistré pourra donc avoir accès a sa propre bibliothèque, pour y ajouter des objets comme en supprimer. 
 
 
 # Critères d'acceptation
