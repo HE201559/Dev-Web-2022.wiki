@@ -10,9 +10,9 @@ objet de sa collection et de se faire une idée de sa valeur globale.
 
 # Critères d'acceptation
 
-*L'élément prix sera visible dans le menu item.
-*Le prix sera afficher automatiquement.
-*Les prix seront cohérent par apport au prix du marché. 
+* L'élément prix sera visible dans le menu item.
+* Le prix sera afficher automatiquement.
+* Les prix seront cohérent par apport au prix du marché. 
 
 ## Validations fonctionnelles spécifiques à la US
 
