@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : L'administrateur sera amener a géré le site en suppriment tout les utilisateur ayant un comportement inadaptée. Par exemple, pseudo a caractère explicite/insultant ou utilisateur mettant en avant ces même propos.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès] = collectionneur
+* Utilisateur enregistré : Ce sont donc des collectionneurs, c'est à dire des utilisateurs qui se sont inscrit et qui souhaite donc géré leur collection depuis notre site. Ils peuvent aussi voir la collection publique d'autre utilisateurs enregistré. 
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : Ce sont les utilisateurs qui ne sont pas inscrit au site. Ils peuvent voir la collection publique des autres utilisateurs mais pas créer la leurs.
 
 # User Stories
 
