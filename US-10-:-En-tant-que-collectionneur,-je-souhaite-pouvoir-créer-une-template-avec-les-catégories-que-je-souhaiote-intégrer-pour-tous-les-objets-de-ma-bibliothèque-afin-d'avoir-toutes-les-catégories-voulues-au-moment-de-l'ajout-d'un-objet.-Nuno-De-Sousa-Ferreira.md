@@ -9,9 +9,13 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 Cette fonctionnalité permet à un utilisateur connecté de créer une template pour la description des objets qui seront dans une bibliothèque.
 L'utilisateur pourra ainsi intégrer toutes les catégories descriptives qu'il veut pour cette bibliothèque en particulier et lors de l'ajout d'un objet, aura accès à tous les champs préétablis.
 L'ajout de template se fera via un bouton "Template" au sein d'une bibliothèque. 
-![Maquette ajout élem](https://i.postimg.cc/Y2T8qgs8/275641931-705951247094516-7943209353256200807-n.png)
-En remplissant la case et en confirmant avec le bouton, on verra que cet élement descriptif apparaît en dessous.
+
 ![Maquette ajout ](https://i.postimg.cc/hGC1F7mL/275592586-940741149826822-9033719064455444996-n.png)
+
+En remplissant la case et en confirmant avec le bouton, on verra que cet élement descriptif apparaît en dessous.
+
+![Maquette ajout élem](https://i.postimg.cc/Y2T8qgs8/275641931-705951247094516-7943209353256200807-n.png)
+
 Une case pour décider l'ordre des éléments est à prévoir aussi. 
 L’intégration de cette UserStory nécessite l’existence de bibliothèque.
 
