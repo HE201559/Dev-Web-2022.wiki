@@ -41,7 +41,7 @@ Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors 
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://user-images.githubusercontent.com/92374656/158061097-2efe8ceb-ad5f-45ed-a165-b9280260698e.png)
 
 # Dépendances techniques
 
