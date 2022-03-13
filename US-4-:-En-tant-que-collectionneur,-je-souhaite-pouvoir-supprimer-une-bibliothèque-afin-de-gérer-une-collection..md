@@ -1,31 +1,31 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+L'US 4 : "En tant que collectionneur, je souhaite pouvoir supprimer une bibliothèque afin de gérer une collection.", a pour but de supprimer une bibliothèque existante si le collectionneur décide pour x raison qu'il ne veut plus gérer cette collection
+La suppression de la bibliothèque sera accessible via un bouton "supprimer cette bibliothèque" placée dans la page accédée via l'onglet de la bibliothèque. Une fois le bouton cliqué, une confirmation sera demandée par mesure de sécurité afin d'éviter toute mauvaise manipulation
 
+La suppression de la collection implique : 
+
+* La suppression de la bibliothèque
+* La suppression de toutes les données internes à cette bibliothèque
+* La suppression de l'onglet permettant d'accéder à la bibliothèque
+
+La création par la suite d'une bibliothèque nommée de la même manière ne reformera pas la collection précédemment supprimée
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+Cette US sera validée si : 
+
+* L'utilisateur a bien accès au bouton de suppression
+* L'utilisateur a bien un pop up de confirmation lors du clic sur le bouton cité précédemment
+* Une fois la bibliothèque supprimée, l'onglet de la bibliothèque disparait de l'écran d'accueil regroupant les onglets de bibliothèques
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque le collectionneur clique sur le bouton de suppression de bibliothèque, un pop up apparait afin de demander une confirmation de suppression 
+* Une fois le bouton de confirmation pressé, les données de la bibliothèque sont bien supprimées
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
 * Le taux de couverture de test de la US est de min XX %
@@ -33,8 +33,7 @@ Par ex :
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
-
+* Le code correspondant à l'US est bien documenté 
 
 # Apparence / Layout
 
