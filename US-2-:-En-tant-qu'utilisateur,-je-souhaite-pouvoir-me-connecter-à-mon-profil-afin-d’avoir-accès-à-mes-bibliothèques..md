@@ -4,7 +4,7 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Une simple page de connexion avec une case "Nom d'utilisateur/E-mail" et une case "Mot de passe" qui permet a l'utilisateur enregistrer d'avoir accès a son compte.
 
 
 # Critères d'acceptation
@@ -13,13 +13,10 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque l'utilisateur déjà inscrit click sur le bouton "connexion", il aura alors accès a son compte (bibliothèque de collection)
+* La connexion doit être sécurisé
+* Un catcha doit être implémenté pour éviter le spam
+ 
 
 ## Validations génériques
 
@@ -39,11 +36,11 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Il y aura un button connexion, dans l'onglet connexion l'utilisateur sera alors invité a se connecter.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://user-images.githubusercontent.com/92374656/158061097-2efe8ceb-ad5f-45ed-a165-b9280260698e.png)
 
 # Dépendances techniques
 
