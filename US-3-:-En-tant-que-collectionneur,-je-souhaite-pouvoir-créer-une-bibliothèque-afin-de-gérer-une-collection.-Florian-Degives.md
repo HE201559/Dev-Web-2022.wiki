@@ -1,10 +1,4 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
-
-[Explication détaillée de la fonctionnalité]
 
 Le but de cette fonctionnalité est de permettre à un utilisateur, une fois connecté, de créer une bibliothèque. Une bibliothèque correspond à une collection. Un utilisateur peut évidemment créer plusieurs bibliothèques si celui-ci souhaite gérer plusieurs collections. Lors de la création, cette bibliothèque pourra être nommée afin qu'un utilisateur puisse s'y retrouver plus facilement si celui-ci a plusieurs collections.
 
@@ -34,8 +28,6 @@ Cette US sera fonctionnelle et validée, si et seulement si :
 * L'utilisateur a bien accès à sa bibliothèque au moment du clic sur "B1"
 
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
-
 ## Validations fonctionnelles spécifiques à la US
  
 * Lorsque l'utilisateur clique sur le bouton " + ", il est redirigé vers un formulaire demandant des informations afin de créer la bibliothèque
@@ -54,7 +46,6 @@ Cette US sera fonctionnelle et validée, si et seulement si :
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
 * Le code de l'US est bien commenté
-* ... ]
 
 
 # Apparence / Layout
