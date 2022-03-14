@@ -38,7 +38,9 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Une fois connecté, l'utilisateur aura accès a son espace virtuel où se trouvent ses bibliothèques qui doivent déjà avoir été créer afin d'avoir accès à cette fonctionnalité. 
+Le bouton se trouvera dans la ligne de chaque objet.
 
 ## Maquettes
 
@@ -49,6 +51,8 @@ Par ex :
 ## Prérequis
 
 [Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+L'utilisateur doit avoir un compte, être connecté et avoir créer une bibliothèque.
+Il doit aussi avoir ajouter au moins un objet dans sa bibliothèque
 
 ## Utilisation de l'API
 
