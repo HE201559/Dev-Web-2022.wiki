@@ -84,7 +84,7 @@ Les fichiers relatifs au backend se trouvent à la racine même du dossier globa
 Elle contient : 
 
 * Un fichier server.js
-* Un dossier routes qui va contenir un dossier routes.js permettant la navigation sur le site
+* Un dossier routes qui va contenir un dossier routes.js qui contiendra les routes permettant l'ajout/suppression/modification des infos dans la DB (exemple de route permettant la création d'une bibliothèque : app.post("/creationbibliotheque", bibliotheque.create);
 * Un dossier controller qui va contenir les controllers 
 * Un dossier model qui va contenir les models
 
