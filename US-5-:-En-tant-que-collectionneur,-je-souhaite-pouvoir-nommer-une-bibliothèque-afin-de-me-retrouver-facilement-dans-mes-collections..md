@@ -36,13 +36,13 @@ Par ex :
 
 L'apparence correspond aux maquettes de l'US 3
 
-![US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
+[US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 
 ## Maquettes
 
 Les maquettes correspondent aux maquettes de l'US 3
 
-![US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
+[US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 
 # Dépendances techniques
 
