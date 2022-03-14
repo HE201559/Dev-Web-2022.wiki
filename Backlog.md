@@ -2,9 +2,9 @@
 
 * Administrateur : L'administrateur sera amener a géré le site en suppriment tout les utilisateur ayant un comportement inadaptée. Par exemple, pseudo a caractère explicite/insultant ou utilisateur mettant en avant ces même propos.
 
-* Utilisateur enregistré : Ce sont donc des collectionneurs, c'est à dire des utilisateurs qui se sont inscrit et qui souhaite donc géré leur collection depuis notre site. Ils peuvent aussi voir la collection publique d'autre utilisateurs enregistré. 
+* Collectionneur : Ce sont donc des utilisateur enregistrés, c'est à dire des utilisateurs qui se sont inscrit et qui souhaite donc géré leur collection depuis notre site. Ils peuvent aussi voir la collection publique d'autre utilisateurs enregistré. 
 
-* Utilisateur : Ce sont les utilisateurs qui ne sont pas inscrit au site. Ils peuvent voir la collection publique des autres utilisateurs mais pas créer la leurs.
+* Visiteur : Ce sont les utilisateurs qui ne sont pas inscrit au site, ne profitant pas des fonctionnalité du site. Ils peuvent voir la collection publique des autres utilisateurs mais pas créer la leurs.
 
 # User Stories
 
@@ -12,8 +12,8 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant qu'utilisateur, je souhaite pouvoir créer un profil (s'inscrire) afin de pouvoir créer des bibliothèques. ](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-1-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-cr%C3%A9er-un-profil-(s'inscrire)-afin-de-pouvoir-cr%C3%A9er-des-biblioth%C3%A8ques.) 
-2. [En tant qu'utilisateur, je souhaite pouvoir me connecter à mon profil afin d’avoir accès à mes bibliothèques.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-2-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-profil-afin-d%E2%80%99avoir-acc%C3%A8s-%C3%A0-mes-biblioth%C3%A8ques.) 
+1. [En tant que visiteur, je souhaite pouvoir créer un profil (s'inscrire) afin de pouvoir créer des bibliothèques. ](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-1-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-cr%C3%A9er-un-profil-(s'inscrire)-afin-de-pouvoir-cr%C3%A9er-des-biblioth%C3%A8ques.) 
+2. [En tant que visiteur, je souhaite pouvoir me connecter à mon profil afin d’avoir accès à mes bibliothèques.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-2-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-profil-afin-d%E2%80%99avoir-acc%C3%A8s-%C3%A0-mes-biblioth%C3%A8ques.) 
 3. [En tant que collectionneur, je souhaite pouvoir créer une bibliothèque afin de gérer une collection. Florian Degives](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 4. [En tant que collectionneur, je souhaite pouvoir supprimer une bibliothèque afin de gérer une collection.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-4-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-supprimer-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.)
 5. [En tant que collectionneur, je souhaite pouvoir nommer une bibliothèque afin de me retrouver facilement dans mes collections.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-5-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-nommer-une-biblioth%C3%A8que-afin-de-me-retrouver-facilement-dans-mes-collections.)
