@@ -45,7 +45,7 @@ Une fois la bibliothèque supprimée, il sera redirigé vers la page Home car la
 
 ## Maquettes
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Rhr9Nkk/maquettesupp.png" alt="maquettesupp" border="0"></a><br /><a target='_blank' href='https://usefulwebtool.com/fr/clavier-mathematique'>symbole appartient</a><br />
 
 # Dépendances techniques
 
