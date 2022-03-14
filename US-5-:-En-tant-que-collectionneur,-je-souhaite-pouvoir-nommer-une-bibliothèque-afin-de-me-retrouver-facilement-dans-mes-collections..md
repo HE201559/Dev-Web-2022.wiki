@@ -1,29 +1,24 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Cette US est une US secondaire de l'US 3. Elle est cependant très importante car celle-ci permettra de nommer une bibliothèque, ce qui permettra de cibler les données à aller chercher dans la DB pour l'affichage des objets de collection. C'est pour cette raison que cette US est une US séparée de la 3.
+La fonctionnalité de cette US sera disponible lors de la création d'une bibliothèque. Une champ "Nom de la bibliothèque" sera disponible lors de la création de celle-ci afin de rentrer le nom de la Bibliothèque.
+Ce champ "Nom de la bibliothèque" est un champ obligatoire. Car sans nom, une requête vers "NULL" ne mènerait à rien.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+L'US sera validée lorsque : 
+
+* Un collectionneur pourra mentionner un nom dans le formulaire de création de bibliothèque
+* Un message d'erreur apparaitra si le champ "Nom de la bibliothèque" est vide
+* La bibliothèque est créée, le nom de l'onglet est le même que les données inscrites dans le champ "Nom de la bibliothèque"
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+Les validations fonctionnelles sont celles de l'US 3, il n'y en a pas spécifiquement pour l'US 5
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+[https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives](US 3)
 
 ## Validations génériques
-
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
 
 Par ex :
 
@@ -33,23 +28,32 @@ Par ex :
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
+* Le code de l'US est bien commenté
+
 
 
 # Apparence / Layout
 
-## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+L'apparence correspond aux maquettes de l'US 3
+
+![US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+Les maquettes correspondent aux maquettes de l'US 3
+
+![US 3](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Pour accéder à cette fonctionnalité, l'utilisateur doit : 
+
+* Pouvoir créer un profil
+* Pouvoir se connecter
+* Pouvoir créer une/des bibliothèque(s)
+* Avoir accès au formulaire de création de bibliothèque
 
 ## Utilisation de l'API
 
@@ -57,16 +61,17 @@ Par ex :
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera seulement la bibliothèque React et celle du CSS utilisé.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Cette US n'a aucun impact dans la DB. Elle permet simplement d'assurer qu'un collectionneur puisse nommer une bibliothèque lors de sa création afin de pouvoir récupérer et afficher les données de celles-ci. Cette création est liée à l'US 3 et la récupération à l'US
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+* Création du champ "Nom de la bibliothèque" dans le formulaire de création
+* Test lors de la validation que la bibliothèque porte bien ce nom
+* Vérification que l'onglet de navigation porte bien ce nom
+* Vérification que la page d'accès vers la bibliothèque contient bien ce nom (url)
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation (Pas encore évalué)
