@@ -80,9 +80,13 @@ Sources :
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Les fichiers relatifs au backend se trouvent à la racine même du dossier global du projet. 
+Elle contient : 
 
-Les fichiers relatifs au backend se trouvent à la racine même du dossier global du projet. Il n'y a pour l'instant que le fichier server.js 
+* Un fichier server.js
+* Un dossier routes qui va contenir un dossier routes.js permettant la navigation sur le site
+* Un dossier controller qui va contenir les controllers 
+* Un dossier model qui va contenir les models
 
 3. Diagramme de classes UML
 
@@ -91,13 +95,15 @@ Les fichiers relatifs au backend se trouvent à la racine même du dossier globa
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Pour l'instant ce n'est qu'une requête HTTP permettant de créer un serveur qui écoute sur le port 5000
+
 
 # API
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-Nous allons utiliser Swagger.
+Nous devons encore discuter de ce que nous allons utiliser. 
+Une possibilité est Swagger, un de ses grands avantages est qu'il génère automatiquement la documentation de l'API, ce qui soulage le travail des développeurs.
 En outil de test, nous utiliserons Postman
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
