@@ -20,21 +20,21 @@ L'utilisateur pourra donc remplir ce formulaire afin d'intégrer les information
 Cette US sera fonctionnelle et validée, si et seulement si : 
 
 * L'onglet " + " qui correspond au bouton d'ajout de bibliothèque est visible et fonctionnel
-* L'utilisateur a accès au formulaire pour insérer les informations lors du clic sur le " + " cité dans le critère précédent
-* L'utilisateur a la possibilité de cliquer sur le bouton de création de bibliothèque une fois les informations remplies
+* Le collectionneur a accès au formulaire pour insérer les informations lors du clic sur le " + " cité dans le critère précédent
+* Le collectionneur a la possibilité de cliquer sur le bouton de création de bibliothèque une fois les informations remplies
 * La nouvelle bibliothèque est bien crée au clic sur le bouton de création
 * La nouvelle bibliothèque est visible à l'emplacement " B1 " (B1 est un exemple) comme sur la première maquette
 * " B1 " correspond bien au nom de la bibliothèque que l'utilisateur aura choisi dans le formulaire de création
-* L'utilisateur a bien accès à sa bibliothèque au moment du clic sur "B1"
+* Le collectionneur a bien accès à sa bibliothèque au moment du clic sur "B1"
 
 
 ## Validations fonctionnelles spécifiques à la US
  
-* Lorsque l'utilisateur clique sur le bouton " + ", il est redirigé vers un formulaire demandant des informations afin de créer la bibliothèque
-* Lorsque l'utilisateur clique sur le bouton " Créer ", une requête SQL va créer une entrée dans la table correspondante avec les informations remplies par l'utilisateur
-* Lorsque l'utilisateur clique sur le bouton " Créer ", il est redirigé vers la page où se trouve les onglets de ses bibliothèques (avec la nouvelle en plus). Cette page correspond à la première maquette
-* Lorsque l'utilisateur revient sur cette page, le nom de la bibliothèque doit correspondre à celui entré dans le formulaire
-* Lorsque l'utilisateur clique sur l'onglet correspondant à la nouvelle bibliothèque, il doit arriver sur la page de celle-ci
+* Lorsque le collectionneur clique sur le bouton " + ", il est redirigé vers un formulaire demandant des informations afin de créer la bibliothèque
+* Lorsque le collectionneur clique sur le bouton " Créer ", une requête SQL va créer une entrée dans la table correspondante avec les informations remplies par l'utilisateur
+* Lorsque le collectionneur clique sur le bouton " Créer ", il est redirigé vers la page où se trouve les onglets de ses bibliothèques (avec la nouvelle en plus). Cette page correspond à la première maquette
+* Lorsque le collectionneur revient sur cette page, le nom de la bibliothèque doit correspondre à celui entré dans le formulaire
+* Lorsque le collectionneur clique sur l'onglet correspondant à la nouvelle bibliothèque, il doit arriver sur la page de celle-ci
 
 
 ## Validations génériques
