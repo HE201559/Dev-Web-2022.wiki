@@ -1,10 +1,8 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7gH5YG2/archio.png" alt="archio" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Yp0df0N/archio.png" alt="archio" border="0"></a>
 
-[Explication textuelle du schéma]
 
 Le dossier gestionnaire est le dossier général qui va contenir l'entièreté du projet.
 Le sous dossier client, est le dossier qui va contenir tout l'aspect frontend du site, il contient un dossier src, qui va contenir tous les components qui seront créer durant le projet.
@@ -15,7 +13,9 @@ Les dossiers node module contiennent les modules installés pour le bon fonction
 
 Une fois le backend et le frontend fonctionnels, ceux-ci communiqueront via des requêtes (fetch GET/POST/UPDATE), qui permettront de mettre à jour les informations demandées/nécessaires pour la demande du client.
 
-Exemple : Un client souhaite ajouter une carte Pokémon à sa collection, il clique sur le bouton "Ajouter un objet", il rempli le formulaire avec les données qu'il souhaite (nom, date, image,...). Au moment de la validation, une requête est ici envoyée vers le serveur, à l'aide d'un fetch POST, ce qui va permettre d'envoyer les données dans la database.
+Ces communications se feront à l'aide de model/controller/routes, les models contiendront la/les requêtes sql permettant de déterminer l'action à exécuter et le controller assurera son bon fonctionnement.  Les routes permettront d'indiquer au fetch dans le frontend le chemin qu'il doit emprunter afin de se retrouver dans l'exécution de l'action que l'on lui demande en backend (lié aux model/controller/routes, la route est spécifiée dans le fetch).
+
+Exemple : Un client souhaite ajouter une carte Pokémon à sa collection, il clique sur le bouton "Ajouter un objet", il rempli le formulaire avec les données qu'il souhaite (nom, date, image,...). Au moment de la validation, une requête est ici envoyée vers le serveur, à l'aide d'un fetch POST (un model/controller/route est crée pour l'exécution de cette requête), ce qui va permettre d'envoyer les données dans la database.
 Une fois les données envoyées, un update du frontend sera fait automatiquement et la nouvelle carte pourra apparaître.
 
 # Backend
