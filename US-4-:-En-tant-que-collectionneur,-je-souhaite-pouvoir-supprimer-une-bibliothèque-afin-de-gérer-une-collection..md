@@ -15,8 +15,9 @@ La création par la suite d'une bibliothèque nommée de la même manière ne re
 
 Cette US sera validée si : 
 
-* L'utilisateur a bien accès au bouton de suppression
-* L'utilisateur a bien un pop up de confirmation lors du clic sur le bouton cité précédemment
+* Le collectionneur a bien une visibilité sur le bouton de suppression
+* Le collectionneur peut cliquer sur le bouton de suppression 
+* Le collectionneur a bien un pop up de confirmation lors du clic sur le bouton cité précédemment
 * Une fois la bibliothèque supprimée, l'onglet de la bibliothèque disparait de l'écran d'accueil regroupant les onglets de bibliothèques
 
 ## Validations fonctionnelles spécifiques à la US
@@ -33,39 +34,50 @@ Cette US sera validée si :
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* Le code correspondant à l'US est bien documenté 
+* Le code correspondant de l'US est bien documenté 
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+Une fois l'utilisateur connecté, il sera redirigé sur la page contenant les onglets de ses bibliothèques (Home). Pour accéder à la fonctionnalité de suppression, il faudra qu'il sélectionne une bibliothèque en cliquant dessus comme s'il voulait accéder à sa collection. Une fois sur cette page,  il y aura un bouton en haut à droite permettant de supprimer la bibliothèque.
+Une fois la bibliothèque supprimée, il sera redirigé vers la page Home car la page de sa bibliothèque n'existera plus
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Pour accéder à cette fonctionnalité, l'utilisateur doit : 
+
+* Pouvoir créer un profil
+* Pouvoir se connecter
+* Pouvoir créer une/des bibliothèque(s)
+* Pouvoir naviguer vers sa/ses bibliothèque(s)
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Cette fonctionnalité n'utilisera l'API seulement pour delete les données d'une bibliothèque. Il n'y aura qu'une requête POST avec un delete à l'intérieur
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Il n'y a pas de librairies spécifiques pour l'intégration de cette fonctionnalité
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La DB sera utilisé en écriture afin de supprimer les données d'une bibliothèque.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+* Créer le bouton de suppression 
+* Créer le pop up de confirmation de suppression
+* Enrégister le nom de la bibliothèque dans le state
+* Création model / controller de suppression
+* Création du fetch permettant la suppression des données
+* Test de suppression (data)
+* Test de l'affichage (suppression de l'onglet)
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation (Pas encore estimé)
