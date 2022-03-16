@@ -257,7 +257,7 @@ Sources :
 Concernant le framework CSS, nous avons opté pour la solution suivante : Sass.  
 Sass est un préprocesseur CSS qui étend les caractéristiques standard de CSS en introduisant les avantages d'un langage de programmation de base.  
 Il permet entre autre d'utiliser des variables, des opérations mathématiques, des mixins, des boucles, des fonctions, des imports et d'autres fonctionnalités intéressantes qui rendent l'écriture CSS beaucoup plus puissante.  
-De plus, il peut s'implétenter selon un "design pattern 7 in 1. Divisé en 7 dossiers et un fichier général, il offre une clarté dans le code et fait partie des bonnes pratiques d'utilisations. Pour plus d'informations selon cette implémentation, se référer [7-1 Sass architecture](https://www.learnhowtoprogram.com/user-interfaces/building-layouts-preprocessors/7-1-sass-architecture) 
+De plus, il peut s'implétenter selon un "design pattern 7 in 1". Divisé en 7 dossiers et un fichier général, il offre une clarté dans le code et fait partie des bonnes pratiques d'utilisations. Pour plus d'informations selon cette implémentation, se référer [7-1 Sass architecture](https://www.learnhowtoprogram.com/user-interfaces/building-layouts-preprocessors/7-1-sass-architecture) 
 
 3. Organisation du code
 
