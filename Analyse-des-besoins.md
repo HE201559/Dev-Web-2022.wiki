@@ -54,7 +54,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 ## Structure du site  
-![Structure du site](https://ibb.co/j8LB6GL)
+![Structure du site](https://i.ibb.co/grDHjwD/Structure-Site.png)
 La seule contrainte graphique est que l'ergonomie du site doit pousser celui-ci à être simple d'utilisation. Au niveau des couleurs, le site doit être un site vivant, mais professionnel.
 
 
