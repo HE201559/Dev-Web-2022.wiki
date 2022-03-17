@@ -1,11 +1,19 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
-L’intégration de cette US permettra au client de se rendre compte de la valeur de chaque 
-objet de sa collection et de se faire une idée de sa valeur globale.
+L’intégration de cette US permettra au collectionneur d'avoir un historique de leurs achats et vente tout ce-ci dans le but de calculer les gains totaux de la que pourra rapporter la collection.
+Pour ce faire l'utilisateur au accès a 5 colonnes : 
+* Prix d'achat : ici le collectionneur introduira le prix d'achat de l'objet.
+* Date d'achat : ici le collectionneur introduira la date d'achat de l'objet.
+* Prix de reventes : ici le collectionneur introduira le prix de revente de l'objet.
+* Date de reventes : ici le collectionneur introduira la date de revente de l'objet.
+* Gains : champ compléter automatiquement si les deux champs prix d'achat et prix de revente on bien été complété.
+
+En plus de ces colonnes le collectionneur pourra voire ces gains totaux calculer automatiquement en dessous de la colonne gains a la dernière ligne de la bibliothèque.
+
+Aucun de ces champs ne sont obligatoire, l'utilisateur pourra les compléter si il le souhaite. 
+ 
 
 
 # Critères d'acceptation
@@ -13,9 +21,9 @@ objet de sa collection et de se faire une idée de sa valeur globale.
 
 ## Validations fonctionnelles spécifiques à la US
 
-* L'élément prix sera visible dans le menu item.
-* Le prix sera afficher automatiquement.
-* Les prix seront cohérent par apport au prix du marché. 
+* Toutes les colonnes sont bien accessible dans la bibliothèque.
+* Les champs compléter sont bien transmis et charger depuis la DB.
+* Le gain sera calculer automatiquement. 
 
 
 ## Validations génériques
