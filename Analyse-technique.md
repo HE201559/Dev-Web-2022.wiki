@@ -174,8 +174,28 @@ Sources :
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+<a href="https://ibb.co/Jq0mXRP"><img src="https://i.ibb.co/Jq0mXRP/diagramme.png" alt="diagramme" border="0"></a>
+
+Ce diagramme contient quatres tables
+
+* tb_Users : Contient les informations à propos des utilisateurs (Dont les Id Autoincrémentés) Contient une PK (Id)
+
+* tb_UsersBiblio : Contient les ID des Utilisateurs et ceux des bibliothèques (Id Autoincrémenté), permet de faire le lien entre un utilisateur et ses bibliothèques
+
+Un utilisateur peut avoir plusieurs bibliothèques mais une bibliothèque ne peut appartenir qu'à un seul utilisateur
+
+Contient une Fk_User_UserBiblio faisant référence à la colonne id de la table tb_Users 
+Contient une PK biblioId
+
+* tb_Bibliotheque : liste des bibliothèques avec les objets listés avec leurs ID (Autoincrémentés)
+
+Une bibliothèque peut contenir plusieurs objets mais un objet ne peut être que dans une seule bibliothèque
+
+Contient une FK fk_UserBibli_Bibli faisant référence à la collone biblioId de la table tb_Users_Biblio
+
+* tb_Objets : Table contenant les informations remplies par le collectionneur à propos de ses objets. Tous les critères de description y sont retrouvés (prix, age, date,...) mais peuvent être null en fonction de si l'utilisateur souhaite utiliser ce critère de description ou non.
+
+Contient une FK fk_Biblio_Objet faisant référence à la colone idObjet de la table tb_Bibliothèque
 
 
 # Frontend 
