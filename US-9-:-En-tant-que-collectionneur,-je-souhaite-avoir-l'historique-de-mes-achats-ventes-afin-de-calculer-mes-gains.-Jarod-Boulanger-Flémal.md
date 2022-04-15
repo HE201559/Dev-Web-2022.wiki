@@ -60,24 +60,21 @@ L'interface de la partie collection du site et la base de donnée devront être 
 
 ## Utilisation de l'API
 
-Normalement aucun.
+L'API sera sollicité pour l’utilisation de la DB.
 
 ## Librairies
 
-Cette US nécessitera seulement la bibliothèque React.
+Cette US nécessitera la librairie React.
 
 ## Impact sur la DB
 
-Normalement aucun sauf si l'on se rend compte qu'il serait meilleur de stocker les résultat dans notre db, dans ce cas il utiliserai la db en écriture et lecture. 
+La db sera utilisée en lecture et écriture dans la table "tb_Objets". 
 
 # Découpage en tâches
 
-- De trouver et d’utiliser une api qui permettra de connaître le prix de chaque article.
-- L’implémentation de ce module dans le module principal du site. Cette api devrait 
-rendre un prix sur basse du nom de l’article
-- De gérer les erreurs qui dans le cas de l’api est que si elle ne trouve rien ou ne 
-fonctionne pas (exemple : time out), « pas de valeur de référence trouver » sera 
-affiché.
+- Utiliser l'API en post et get pour envoyer et recevoir les données entrées par le collectionneur.
+- L’implémentation de ce module dans le module de la bibliothèque déjà présente du site.
 
-Tout ceci devrait prendre 15 heures.
+
+Tout ceci devrait prendre 7 heures.
 
