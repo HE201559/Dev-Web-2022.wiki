@@ -40,25 +40,24 @@ Cette US sera accessible depuis le menu principal sous le nom de Bibliothèques.
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+L'interface de la partie collection du site et le menu principal du site devront être réalisées au préalable.
+
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
-
+Cette US n'utilise pas l'API.
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera la librairie React.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
-
+Aucun, simple lien dans la page.
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+* Ajout de l'onglet "Mes bibliothèques" dans le menu principale qui renvoie vers la page de bibliothèque.
 
-+ Estimation du temps de réalisation
+Tout ceci devrait prendre 2 heures.
+
+
 
