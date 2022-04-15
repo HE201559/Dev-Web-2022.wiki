@@ -34,8 +34,7 @@ Par ex :
 ## Emplacement
 Cette US sera accessible depuis le menu principal sous le nom de Bibliothèques.
 ## Maquettes
-
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![screely-1650028144582](https://user-images.githubusercontent.com/92374656/163574544-a3fb7d03-78eb-414b-ac2d-09d6c8478adb.png)
 
 # Dépendances techniques
 
