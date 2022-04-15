@@ -37,8 +37,8 @@ Par ex :
 ## Emplacement
 Cette fonctionnalité est accessible depuis le menu spécial réservé au administrateurs.
 ## Maquettes
+![screely-1650036085894](https://user-images.githubusercontent.com/92374656/163588955-06fda869-ff3c-41e5-bd0b-43605a667163.png)
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
 
 # Dépendances techniques
 
