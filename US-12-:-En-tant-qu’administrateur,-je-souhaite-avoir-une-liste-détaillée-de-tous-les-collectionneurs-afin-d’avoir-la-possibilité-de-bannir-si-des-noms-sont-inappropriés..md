@@ -35,8 +35,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
-
+Cette fonctionnalité est accessible depuis le menu spécial réservé au administrateurs.
 ## Maquettes
 
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
@@ -45,25 +44,27 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
-
+* DB avec champ admin.
+* Page de connexion.
+* Interfaces principale du site WEB.
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
-
+Méthode get pour récupérer les informations des utilisateurs et méthode post pour marqué les collectionneurs comme banni. 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera la librairie React.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La db sera utilisée en lecture et écriture dans la table "tb_Users".
+
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+* Création de la page spécifique au administrateurs.
+* Affichage des informations des collectionneurs.
+* Ajout du button "bannir" 
 
-+ Estimation du temps de réalisation
+Tout ceci devrait prendre 10 heures.
+
 
