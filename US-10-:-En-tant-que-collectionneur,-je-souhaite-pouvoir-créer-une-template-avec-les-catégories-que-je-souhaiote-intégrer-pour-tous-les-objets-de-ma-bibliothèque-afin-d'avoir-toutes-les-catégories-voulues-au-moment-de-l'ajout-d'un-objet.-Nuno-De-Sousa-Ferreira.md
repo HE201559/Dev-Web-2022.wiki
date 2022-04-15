@@ -22,13 +22,15 @@ L’intégration de cette UserStory nécessite l’existence de bibliothèque.
 
 # Critères d'acceptation
 
+
+
+## Validations fonctionnelles spécifiques à la US
+
 * Un bouton fonctionnel "Template" est présent sur la page.
 
 * Lorsque la template est utilisable lors de l'ajout d'objet.
 
 * Une fois un objet ajouté, que les éléments préremplis dans la template s'affichent correctement.
-
-## Validations fonctionnelles spécifiques à la US
 
 * Lorsque l'utilisateur clique sur le bouton "Template", il est renvoyé vers un formulaire lui demandant d'ajouter les éléments descriptifs des objets.
 
@@ -63,15 +65,15 @@ L'utilisateur doit avoir un compte, être connecté et avoir créer une biblioth
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+L'API sera sollicité pour l’utilisation de la DB.
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera la librairie React.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La db sera utilisée en lecture et écriture dans la table "tb_Objets".
 
 # Découpage en tâches
 
