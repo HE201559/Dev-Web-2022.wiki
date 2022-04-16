@@ -11,8 +11,8 @@ Le but de cette fonctionnalité est de permettre à un collectionneur, une fois 
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Lorsque le collectionneur  pourra voir ces bibliothèques en cliquant sur l'une des option du menu principale.
-    - Si une personne non connectée click sur cette option du menu, il sera redirigé vers la page de connexion du site. 
+* Lorsque le collectionneur pourra voir ces bibliothèques en cliquant sur l'option "Mes collections" du menu principale.
+    - Si la personne n'est pas connecté, l'option ne sera pas visible. 
 
 ## Validations génériques
 
