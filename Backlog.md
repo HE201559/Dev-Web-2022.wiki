@@ -29,7 +29,7 @@
 15. En tant qu’administrateur, je souhaite avoir une liste détaillée du nombre d’objets intégrés à des collections afin de pouvoir en tirer des statistiques.
 16. En tant que collectionneur je souhaite pouvoir avoir accès à une page détaillant toutes mes statistiques afin d’avoir toutes les informations liées à ma collection sous la main. 
 17. En tant que collectionneur, je souhaite pouvoir avoir accès à une page récapitulative de mes bibliothèques afin d’avoir de plus amples informations à propos de mes bibliothèques.
-18. En tant que collectionneur je souhaite pouvoir avoir une page récapitulative des collections d’objets afin de savoir exactement tout ce qui se trouve dans celui-ci. 
+18. US 18 : En tant que collectionneur je souhaite pouvoir à des informations récapitulative des collections d’objets afin de savoir exactement tout ce qui se trouve dans celles-ci.
 19. En tant que collectionneur je souhaite déplacer les objets de ma collection vers une page ma boutique qui est en public afin d’avoir une page qui puisse être envoyé à de potentiels clients. 
 20. En tant que collectionneur je souhaite pouvoir trier et filtrer facilement les objets de ma collection afin de retrouver/comparer plus facilement certains objets. 
 21. En tant que collectionneur je souhaite pouvoir afficher les derniers ajouts à ma collection afin d’être sûr d’avoir bien ajouté les derniers éléments. 
