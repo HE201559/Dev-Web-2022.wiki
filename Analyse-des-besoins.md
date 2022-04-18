@@ -37,7 +37,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 |--------------|-----------------------|--------------------|
 |  7 février   | Généralités du projet | Acceptation client |
 |  22 avril    | Avancement du projet  |                    |
-|              |                       |                    |
+| 20 mai       | Présentation projet   |                    |
 
 
 
