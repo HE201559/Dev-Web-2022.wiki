@@ -33,7 +33,8 @@
 
 ## Rapport Clockify  
 * Rapport Général - Récapitulatif : https://app.clockify.me/shared/622f66dac35d774b54a24fa2  
-* Rapport Général - Détaillé : https://app.clockify.me/shared/622f603491b4c92b67285475  
+* Rapport Général - Détaillé : https://app.clockify.me/shared/622f603491b4c92b67285475 
+* Rapport Récapitulatif - Team : https://app.clockify.me/shared/625d6cc1149f2726b7cb53f8 
 * Rapport Récapitulatif - Victor : https://app.clockify.me/shared/622f6781c35d774b54a24fa3
 * Rapport Récapitulatif - Florian : https://app.clockify.me/shared/622f679791b4c92b67285492  
 * Rapport Récapitulatif - Nuno : https://app.clockify.me/shared/622f67b491b4c92b67285494
