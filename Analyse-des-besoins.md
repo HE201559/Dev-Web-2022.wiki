@@ -36,7 +36,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |  7 février   | Généralités du projet | Acceptation client |
-|              |                       |                    |
+|  22 avril    | Avancement du projet  |                    |
 |              |                       |                    |
 
 
