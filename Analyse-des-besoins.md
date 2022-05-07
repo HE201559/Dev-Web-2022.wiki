@@ -36,9 +36,21 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |  7 février   | Généralités du projet | Acceptation client |
-|  22 avril    | Avancement du projet  |                    |
+|  4 mai       | Avancement du projet  |   Voir ci-dessous  |
 | 20 mai       | Présentation projet   |                    |
 
+Compte rendu du 7 février : 
+
+Proposition du projet au client. Etant un collectionneur de cartes Pokémon dirigée vers l'achat revente, le client trouve que le site a un potentiel.
+
+
+Compte rendu du 4 mai : 
+
+Globalement positif, les fonctionnalités sont ok pour lui, son but étant de gérer une collection Pokémon avec une optique d'achat revente. Le calcul des bénéfices par carte et global permet une bonne vision des bénéfices / pertes
+
+Mieux si possibilité d'intégrer une image pour les objets (prévu mais pas encore fonctionnel)
+
+Visuel des formulaires à revoir 
 
 
 # [Backlog](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/Backlog)
