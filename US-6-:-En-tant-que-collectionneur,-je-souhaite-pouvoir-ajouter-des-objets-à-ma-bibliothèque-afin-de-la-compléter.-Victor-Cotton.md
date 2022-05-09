@@ -13,7 +13,7 @@ L’ajout d’objet se fera via plusieurs champs :
 Nom objet - Description - Date d’achat - Prix - Photo
 A noter que l’affichage du prix sera dynamique et s’imbrique avec la US3.
 
-L’action d’ajout se fera via un bouton « + » au sein d’une bibliothèque. Au clic, le tableau permettant l’ajout d’un objet apparaît alors. 
+L’action d’ajout se fera via un bouton « Ajouter un objet » au sein d’une bibliothèque. Au clic, le tableau permettant l’ajout d’un objet apparaît alors. 
 
 Les objets et données relatives à ceux-ci seront stockés en base de données. Des échanges et mise en place de route avec l’API sont donc à prévoir.
 
