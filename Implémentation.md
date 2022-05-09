@@ -22,8 +22,39 @@
 
 [US 6](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton) 
 
+# But
+
 Le but de cet US était de pouvoir ajouter des objets dans une bibliothèque.
 
+# Réalisation
+
+Cette US a commencée par la création de tables en DB permettant de stocker les objets.
+J'ai ensuite créer une page (ajoutObjet.js) qui contient un formulaire avec les informations à remplir afin d'ajouter un objet.
+Les champs de ce formulaire doivent être remplis, du type voulu ( double pour le prix, date pour la date et string pour le reste) afin que la requête soit envoyée, au cas échéant une alerte apparaît à l'écran
+Au niveau des restrictions, suite à un manque au niveau de la description textuelle de cette US, j'ai choisi de limiter la taille en fonction des tailles attribuées dans la DB (varchar 100 pour tous les champs, sauf date et prix)
+La date est également bloquée à la date du jour et les dates antérieures
+
+Une fois le formulaire rempli, le clic sur le bouton d'envoi déclenche une fonction contenant deux fetch : 
+
+Un vers cette route : 
+http://localhost:5000/ajoutObjetTbBiblio
+
+L'autre vers celle-ci : 
+http://localhost:5000/ajoutObjetTbObjets 
+
+Le premier fetch va envoyer certaines données dans la table tb_Bibliotheque, permettant de créer l'objet.
+Cette table établi le lien entre un objet et sa bibliothèque
+
+Le second va envoyer tous les détails (prix, état,...) de l'objet dans la table tb_Objets
+Cette table va contenir les informations introduites dans le formulaire par le créateur de l'objet
+
+Cette division permet d'éviter toute redondance. Sans celle-ci, ma table d'objet contiendrait des champs identiques et cela créerait une redondance dans cette même table. Ayant voulu éviter ce problème, j'ai donc divisé cette table en deux distinctes.
+
+Le chemin global des requêtes est celui-ci : 
+
+frontend -> fetch -> route -> controller -> model -> DB
+
+Les informations du formulaires suivent donc ce chemin précis afin d'être inséré comme données dans nos tables.
 
 ## Bilan [nom étud. 2]
 
