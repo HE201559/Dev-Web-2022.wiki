@@ -32,12 +32,42 @@ Classez ces menaces en fonction du risque.]
 
 ## Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+En tant que cadre d'apprentissage et non commercial, le GDPR ne s'applique pas à notre application.
+
+Cependant, nous savons que si c'était un cadre purement commercial, nous aurions ces règles à suivre : 
+
+* Expliquer à l'utilisateur comment nous récoltons ses données, les utilisons, les partageons et les sécurisons
+
+* Un utilisateur peut accepter ou non les termes de services
+
+* Un utilisateur peut consulter les termes de services
+
+* Un utilisateur doit savoir pourquoi nous récoltons ses données et à quelle durée
+
+* Un utilisateur doit être mis au courant si nous partageons ses données avec d'autres entreprises à but commercial
+
+* Un utilisateur a 8 droits : 
+
+   1. Le droit d'être informé
+   2. Le droit d'accès
+   3. Le droit de rectification
+   4. Le droit de suppression
+   5. Le droit de restriction
+   6. Le droit de "data portability"
+   7. Le droit d'opposition
+   8. Les droits liés à la prise de décision automatisée et au profilage
+ 
 
 ## Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Dans le cadre d'un projet étudiant et non commercial, nous ne sommes pas en obligation de nous soumettre au règlement du GDPR
+
+## Sources
+
+https://www.privacypolicies.com/blog/gdpr-eight-user-rights/#:~:text=Explanation%20of%20rights%20to%20rectification,contractual%20requirement%20and%20any%20consequences
 
 # Bilan
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+
+
