@@ -23,7 +23,7 @@ L'utilisateur pourra donc remplir ce formulaire afin d'intégrer le nom nécessa
 Cette US sera fonctionnelle et validée, si et seulement si : 
 
 * Le bouton "ajouter une bibliothèque" qui correspond au bouton d'ajout de bibliothèque est visible et fonctionnel
-* Le collectionneur peut insérer un nom pour sa bibliothèque
+* Le collectionneur peut insérer un nom pour sa bibliothèque dans le champ prévu pour cette fonctionnalité
 * Le collectionneur a la possibilité de cliquer sur le bouton de création de bibliothèque une fois le nom rempli
 * La nouvelle bibliothèque est bien crée au clic sur le bouton de création
 * La nouvelle bibliothèque est visible à la suite des autres (donc elle est la dernière) tout en bas de la page
