@@ -8,6 +8,8 @@ Pour les tests d'intégration, nous avons utilisé Postman afin de créer un sc�
 
 J'ai utilisé Postman car c'est un outil avec lequel l'on peut créer sans trop de difficultés des scénarios. Une fois appuyé sur "RUN", les tests s'exécutent automatiquement et il est possible d'avoir des réponses détaillées des requêtes faites vers l'API.
 
+Postman permet également de générer des tests et ensuite de les exporter au format JSON afin de les ajouter dans le code de l'application
+
 ## Tests unitaires : Bilan
 
 [A indiquer : 
@@ -33,7 +35,9 @@ Voici un screenshot des tests réalisés
 
 <a href="https://ibb.co/4gFzp6G"><img src="https://i.ibb.co/4gFzp6G/testinteg.png" alt="testinteg" border="0"></a>
 
+Voici le lien vers la page de test : 
 
+[Tests d'intégration](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/main/gestionnaire/tests%20int%C3%A9gration/Tests%20integration.postman_collection.json)
 
 ## Tests end-to-end : Bilan 
 
