@@ -10,7 +10,7 @@ Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà cré
 
 Une fois cliqué, voici à quoi ressemblera le formulaire d'ajout de bibliothèque 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/rHcCBQh/maquetteform.png" alt="maquetteform" border="0"></a>
+<a href="https://ibb.co/GTydVms"><img src="https://i.ibb.co/GTydVms/Maquette1.png" alt="Maquette1" border="0"></a>
 
 L'utilisateur pourra donc remplir ce formulaire afin d'intégrer les informations nécessaires à la création d'une bibliothèque. Une fois terminé, il pourra appuyer sur le bouton "Créer" afin de créer cette bibliothèque. 
 
