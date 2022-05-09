@@ -18,11 +18,12 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan [Florian Degives]
 
-[Lien vers la description de l'US implémentée]
+[US 6](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton) 
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Le but de cet US était de pouvoir ajouter des objets dans une bibliothèque.
+
 
 ## Bilan [nom étud. 2]
 
