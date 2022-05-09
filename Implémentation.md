@@ -22,11 +22,11 @@
 
 [US 6](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-6-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-ajouter-des-objets-%C3%A0-ma-biblioth%C3%A8que-afin-de-la-compl%C3%A9ter.-Victor-Cotton) 
 
-# But
+### But
 
 Le but de cet US était de pouvoir ajouter des objets dans une bibliothèque.
 
-# Réalisation
+### Réalisation
 
 Cette US a commencée par la création de tables en DB permettant de stocker les objets.
 J'ai ensuite créer une page (ajoutObjet.js) qui contient un formulaire avec les informations à remplir afin d'ajouter un objet.
