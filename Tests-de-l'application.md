@@ -17,7 +17,7 @@ La totalité de ce scénario contient 11 test, permettant de vérifier la vitess
 
 Voici un screenshot des tests réalisés 
 
-<a href="https://ibb.co/4gFzp6G"><img src="https://i.ibb.co/PzrKg7n/testinteg.png" alt="testinteg" border="0"></a>
+<a href="https://ibb.co/4gFzp6G"><img src="https://i.ibb.co/4gFzp6G/testinteg.png" alt="testinteg" border="0"></a>
 
 ## Tests unitaires : Bilan
 
