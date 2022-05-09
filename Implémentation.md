@@ -67,6 +67,12 @@ creationObjetTbBiblio / creationObjetTbObjets également
 
 Les informations du formulaires suivent donc ce chemin précis afin d'être inséré comme données dans nos tables.
 
+En terme de problèmes rencontrés, j'ai eu un soucis au niveau de la récupération des donnes du body de mon fetch. Les donnes étaient envoyées avec les bons éléments (les valeurs des champs des formulaires du frontend), mais récupérées en "undefined".
+Le soucis était que les données étaient modifiées sur le chemin, et qu'elle avaient changé de format et n'était pas récupérées en JSON.
+Dans les anciennes versions de réact, nous pouvions utiliser un body parser dans app.js. Actuellement, nous devons le créer dans routes.js et l'appliquer sur chaque requete POST comme ceci : 
+
+app.post("/ajoutObjetTbObjets", **jsonParser**, bibliotheques.creationObjetTbObjets);
+
 ## Bilan [nom étud. 2]
 
 ... 
