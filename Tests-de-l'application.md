@@ -6,18 +6,7 @@
 
 Pour les tests d'intégration, nous avons utilisé Postman afin de créer un scénario partant de la création de compte d'un utilisateur.
 
-Ce scénario contient 4 parties : 
-
-* La création d'un utilisateur test
-* La simulation de connexion de cet utilisateur
-* La suppression de son compte
-* Un test vérifiant que le compte n'existe plus
-
-La totalité de ce scénario contient 11 test, permettant de vérifier la vitesse de réponse, le code de réponse (200), les valeurs renvoyées, le type retourné
-
-Voici un screenshot des tests réalisés 
-
-<a href="https://ibb.co/4gFzp6G"><img src="https://i.ibb.co/4gFzp6G/testinteg.png" alt="testinteg" border="0"></a>
+J'ai utilisé Postman car c'est un outil avec lequel l'on peut créer sans trop de difficultés des scénarios. Une fois appuyé sur "RUN", les tests s'exécutent automatiquement et il est possible d'avoir des réponses détaillées des requêtes faites vers l'API.
 
 ## Tests unitaires : Bilan
 
@@ -31,7 +20,19 @@ Voici un screenshot des tests réalisés
 
 ## Tests d'intégration : Bilan 
 
-[Idem]
+Ce scénario contient 4 parties : 
+
+* La création d'un utilisateur test
+* La simulation de connexion de cet utilisateur
+* La suppression de son compte
+* Un test vérifiant que le compte n'existe plus
+
+La totalité de ce scénario contient 11 test, permettant de vérifier la vitesse de réponse, le code de réponse (200), les valeurs renvoyées, le type retourné
+
+Voici un screenshot des tests réalisés 
+
+<a href="https://ibb.co/4gFzp6G"><img src="https://i.ibb.co/4gFzp6G/testinteg.png" alt="testinteg" border="0"></a>
+
 
 
 ## Tests end-to-end : Bilan 
