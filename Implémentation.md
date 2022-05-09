@@ -54,6 +54,17 @@ Le chemin global des requêtes est celui-ci :
 
 frontend -> fetch -> route -> controller -> model -> DB
 
+[routes](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/main/gestionnaire/routes/routes.js)
+
+[controller](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/main/gestionnaire/controller/bibliotheques.controller.js)
+
+creationObjetTbBiblio / creationObjetTbObjets
+
+[model](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/main/gestionnaire/model/bibliotheques.model.js)
+
+creationObjetTbBiblio / creationObjetTbObjets également
+
+
 Les informations du formulaires suivent donc ce chemin précis afin d'être inséré comme données dans nos tables.
 
 ## Bilan [nom étud. 2]
