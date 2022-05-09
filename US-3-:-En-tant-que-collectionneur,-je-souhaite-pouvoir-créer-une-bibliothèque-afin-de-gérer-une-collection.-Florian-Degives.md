@@ -4,7 +4,7 @@ Le but de cette fonctionnalité est de permettre à un utilisateur, une fois con
 
 Pour plus d'explications, j'intègre ci-dessous une maquette représentant cette fonctionnalité.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7Q8YGQq/maquette.png" alt="maquette" border="0"></a>
+<a href="https://ibb.co/sj1XXXc"><img src="https://i.ibb.co/sj1XXXc/Maquette2.png" alt="Maquette2" border="0"></a>
 
 Pour expliquer ce schéma, B1 et B2 représentent des bibliothèques déjà créées, ces noms seront remplacés par les noms choisi par l'utilisateur au moment de la création de la bibliothèque. Le petit " + " à coté est le bouton sur lequel l'utilisateur devra cliquer afin d'ajouter une bibliothèque. Cette page sera visible sur la page d'accueil post connexion. Sans cette connexion, l'utilisateur n'a aucun accès à ses bibliothèques car chacune d'elles sont liées au profil de l'utilisateur
 
