@@ -66,6 +66,8 @@ Dans le cadre d'un projet étudiant et non commercial, nous ne sommes pas en obl
 
 https://www.privacypolicies.com/blog/gdpr-eight-user-rights/#:~:text=Explanation%20of%20rights%20to%20rectification,contractual%20requirement%20and%20any%20consequences
 
+https://ec.europa.eu/info/law/law-topic/data-protection/reform/rules-business-and-organisations/application-regulation/who-does-data-protection-law-apply_en
+
 # Bilan
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
