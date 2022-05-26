@@ -79,6 +79,25 @@ Globallement, je pense que le temps que j'ai consacré à ce projet correspond a
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
 
-# Bilans individuels
+# Bilans individuels (Ici en attente parce qu'il n'y a pas le devoir moodle)
 
 Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
+
+### Bilan personnel [Florian]
+
+Pour résumer ce projet, celui-ci m'a appris discipline, théorie et adaptation : 
+
+* La discipline car dans un projet d'équipe, nous nous devons de répartir le travail, le réaliser pour une date "x" et d'aider les autres en cas de besoin. Il est donc primordial se bien communiquer et de gérer son temps
+
+* La théorie car il m'a évidemment appris beaucoup de choses en terme de technologie, logique de programmation et m'a également permit de m'améliorer globallement dans la programmation
+
+* Et enfin adaptation, car compte tenu de la situation, nous en avons vraiment eu besoin, pour faire des choix, se recibler sur le travail à faire et récupérer les tâches que d'autres n'ont pas réalisés.
+
+Personnelement, je suis très content de ce projet. Nous nous sommes très vite retrouvés dans l'ambarras suite à l'abandon de deux élèves.
+Compte tenu de la situation, le projet rendu est pour moi tout à fait correct. Le fait d'être à deux, a été aussi pour moi perçu comme un petit "boost" qui nous a obligé évidemment à travailler beaucoup plus mais surtout de gérer notre temps au mieux pour ne pas en perdre.
+
+Le fait d'avoir été deux nous a quand même beaucoup impacté, même en travaillant beaucoup, c'était impossible de fournir le travail de 4 personnes motivées. Cela a un côté décevant, car à 4, le projet aurait été beaucoup plus peaufiné.
+De l'autre côté, j'ai fait tout mon possible pour que le projet aboutisse et je suis assez fier du travail fourni par rapport à l'effectif de l'équipe.
+
+Je suis également très content de la bonne humeur au sein de l'équipe. Nous nous sommes retrouvés au fil du temps et finalement assez rapidement, à deux. Cela a légèrement plombé le moral mais nous avons su relativiser et se reconcentrer sur le travail à fournir pour présenter un projet dont nous sommes fier
+
