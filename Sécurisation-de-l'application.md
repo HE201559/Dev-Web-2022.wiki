@@ -30,7 +30,7 @@
 ### Spam pour créé un déni de service
 * Mise en place de Fail2ban.
 ### Spam de la DB pour si connecter
-* Création d'un utilisateur remote qui n'a que les droits necessaire pour le bon fonctionnement de l'API.
+* Désactivation de l'utilisateur root et création d'un utilisateur remote qui n'a que les droits necessaire pour le bon fonctionnement de l'API.
 * Mot de passe fort.
 * Mise en place de Fail2ban.
 ### Echange des données du front end et de l'API en HTTP
