@@ -105,6 +105,24 @@ Dans les anciennes versions de réact, nous pouvions utiliser un body parser dan
 
 app.post("/ajoutObjetTbObjets", **jsonParser**, bibliotheques.creationObjetTbObjets);
 
-## Bilan [nom étud. 2]
+## Bilan [Jarod]
+[US 10](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-10-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-template-avec-les-cat%C3%A9gories-que-je-souhaite-int%C3%A9grer-un-objet-de-ma-biblioth%C3%A8que-afin-de-pouvoir-ajouter-un-nouveau-champ-unique-a-un-objet.-Nuno-De-Sousa-Ferreira)
 
+### But
+
+Le but de l'us est de permettre aux collectionneurs de créer leurs propre catégorie personnalisée.
+
+### Réalisation
+
+Cette US fait partie de l'interface d'un objet, un bouton permet aux collectionneurs de rajouter un champ personnalisé a un objet. Ce bouton déclenche un pop up qui demande a l'utilisateur le nom du champ personnalisé et et la valeur qu'il veut ajouter, un bouton permet d'envoyer ces donnés au back en via le controller qui l'envoie ensuite à la DB grace au model.
+
+La requête est la suivante : 
+
+https://176.96.231.198:5000/ajoutModele/"idObjetModele"
+
+L'us contient aussi l'affichage des champs personnalisé dans les cartes des objets qui en contiennent grace à la requête suivante : 
+
+https://176.96.231.198:5000/findChampsPersos
+
+Un tri va alors être effectuer pour savoir a quelle carte va quel champ personnalisé. Ces champs seront alors afficher comme si ils étaient des champs obligatoire. 
 ... 
