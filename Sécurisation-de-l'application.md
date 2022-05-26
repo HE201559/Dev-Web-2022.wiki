@@ -25,7 +25,7 @@ Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 * Divulgation de mot de passe dans le code.
-> Mot de passe remplacer par des asterisks. 
+* *  Mot de passe remplacer par des asterisks. 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
