@@ -71,6 +71,10 @@ Les coachings ne sont pas comptabilisés dans le projet et je compte également 
 
 Globallement, je pense que le temps que j'ai consacré à ce projet correspond au temps demandé pour la réussite du projet.
 
+### Remarques [Jarod]
+
+J'ai mis un certain moment a me lancer dans le projet pour la simple raison que je ne connaissais pas encore les technologies employé. Etant donné que nous étions que deux et que le projet devait avancer, j'ai donc due prendre le train en marche sans même avoir acheté les tickets. Les heurs de de coaching et workshops ne sont repris dans mon clockify malgré tout j'était présent a tout les coaching et workshops sauf a celui de la semaine 09/05 à cause de ma semaine international.  
+
 ## Rapport Clockify  
 * Rapport Général - Récapitulatif : https://app.clockify.me/shared/622f66dac35d774b54a24fa2  
 * Rapport Général - Détaillé : https://app.clockify.me/shared/622f603491b4c92b67285475 
