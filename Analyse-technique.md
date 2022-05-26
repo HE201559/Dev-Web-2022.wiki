@@ -279,6 +279,13 @@ Sass est un préprocesseur CSS qui étend les caractéristiques standard de CSS 
 Il permet entre autre d'utiliser des variables, des opérations mathématiques, des mixins, des boucles, des fonctions, des imports et d'autres fonctionnalités intéressantes qui rendent l'écriture CSS beaucoup plus puissante.  
 De plus, il peut s'implétenter selon un "design pattern 7 in 1". Divisé en 7 dossiers et un fichier général, il offre une clarté dans le code et fait partie des bonnes pratiques d'utilisations. Pour plus d'informations selon cette implémentation, se référer [7-1 Sass architecture](https://www.learnhowtoprogram.com/user-interfaces/building-layouts-preprocessors/7-1-sass-architecture) 
 
+
+[RECTIFICATION]
+
+De basee, nous voulions utiliser SASS, sauf que nous nous sommes retrouvés à deux au lieu de 4, et la personne connaissant SASS et sensée nous introduire à ce framework a décidé d'arrêter le projet.
+React permettant d'intégrér code et CSS dans la même page en utilisant le framework Bootstrap, nous avons décidé de nous rediriger vers cette technologie 
+
+
 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
@@ -288,8 +295,10 @@ Il contient également le fichier app.js qui permet le lancement de l'applicatio
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+Ayant mis en place l'intégration continue au niveau frontend, l'avancement de l'apparence de l'application peut se faire directement en cliquant sur ce lien
+
+[Site web](https://gestionnaire-collection.netlify.app/)
 
 5.  Fonctionnement
 
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+Le fonctionnement de la fonctionnalité d'ajout d'un objet a été expliqué par Florian Degives lors d'un coaching avec Mr Van Dormael
