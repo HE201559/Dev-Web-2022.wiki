@@ -1,20 +1,52 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+Afin que notre code soit qualitatif, nous avons utilisé une fonction de l'éditeur VSCode (nous nous sommes mis d'accord pour utiliser ceci)
+Cette fonctionnalité est un linter intégré. C'est à dire qu'en quelques clics, nous avons tous, un "format on save" c'est à dire qu'à chaque sauvegarde de modification d'un fichier, ce fichier est automatiquement indenté correctement.
+
+L'intégration continue de notre site (à chaque push sur la branche déploiement de notre github, le site est automatiquement mis à jour), comprend également un "test de syntaxe" qui nous renvoie les erreurs 
+
+Voici un exemple de ce que le test renvoie
+
+<a href="https://ibb.co/SvGj9y7"><img src="https://i.ibb.co/SvGj9y7/test.png" alt="test" border="0"></a>
 
 # Bilan global de la réalisation
 
+Le bilan global est que les user story principales sont implémentées (Sauf 10 ?).
+Le site est totalement fonctionnel et les US manquantes sont des US apportant des fonctionnalités secondaires non principales au fonctionnement du site web
+
 ## Historique des fonctionnalités
 
+Nous avons suivi l'ordre des US pour l'intégration des fonctionnalités ( sauf 10 ?à
+
 [Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+
+Le trello détaille les US qui ont été terminées par date de coaching
+
+[Trello](https://trello.com/b/aherZsqA/projetweb-2022)
 
 ## Historique de conception
 
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
+Nous avons tout d'abord modifié l'apparence globale, le choix fait avant la réalisation du projet n'était pas du tout optimal
+
+Nous avons également choisi de ne plus utiliser SASS en tant que technologie css mais d'utiliser Bootstrap. Le fait que nous nous sommes retrouvés à deux au lieu de quatre nous a dirigé vers une technologie que nous connaissions tous les deux dans le but de ne pas "perdre de temps" à apprendre une technologie css
+
+Nous sommes conscient que l'apprentissage du SASS aurait pu nous être bénéfique, mais le manque d'effectif nous a obligé a faire certains choix pour que l'avancement sois à jour avec les coachings
+
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+Nous n'avons pas vu ou détéctés de bugs techniques au cours de nos différents tests
+
+Il y a cependant des pistes d'améliorations non négligeables que nous n'avons hélas par eu le temps de mettre en place suite à la division par deux du nombre de participants au projet.
+
+Sécurité : 
+* Mise en place d'une authentification à l'aide de token
+* Sécurisation de la page administrateur (à faire via la création d'un utilisateur admin)
+* Le certificat SSL est autosigné, l'https peut ne pas s'afficher suite à cela (il est bien appliqué au frontend est au backend)
+
+US : 
+* Intégrations de l'ajout d'image par objet (pas encore intégrée car le moyen d'envoyer les images vers la DB ne correspondait pas avec un format BLOB)
 
 # Bilan des implémentations individuelles d'US
 
@@ -37,10 +69,10 @@ La date est également bloquée à la date du jour et les dates antérieures
 Une fois le formulaire rempli, le clic sur le bouton d'envoi déclenche une fonction contenant deux fetch : 
 
 Un vers cette route : 
-http://localhost:5000/ajoutObjetTbBiblio
+https://176.96.231.198:5000/ajoutObjetTbBiblio
 
 L'autre vers celle-ci : 
-http://localhost:5000/ajoutObjetTbObjets 
+https://176.96.231.198:5000/ajoutObjetTbObjets 
 
 Le premier fetch va envoyer certaines données dans la table tb_Bibliotheque, permettant de créer l'objet.
 Cette table établi le lien entre un objet et sa bibliothèque
