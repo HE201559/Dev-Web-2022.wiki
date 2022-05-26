@@ -4,6 +4,10 @@
 
 Dans le cadre du projet de Développement Web III, nous avons proposé à un client si cela l'intéresserait que nous lui créons un site web permettant la gestion de sa collection de cartes Pokémons. Ce site aurait pour but de pouvoir gérer une quelconque collection ( ici de Pokémons car c'est la collection du client ). Ce site permettrait autant de gérer une collection, que permettre le calcul de gain/perte lors de l'achat revente de tout objet.
 
+Ce site permettrait donc à un utilisateur de créer une ou plusieurs collections (le nom de cette collection choisi par l'utilisateur permet d'identifier cette collection)
+
+Dans chaque collection, l'utilisateur pourra y ajouter un ou plusieurs objets, détaillés ou non
+
 2. Présentation du client et de son domaine d'activité
 
 Ce client est un étudiant d'une vingtaine d'années ayant un kot à LLN. Ses études se déroulent en comptabilité.
