@@ -16,6 +16,8 @@
 * Echange des données du front end et de l'API en HTTP.
 ### La DB
 * Spam de la DB pour si connecter.   
+### Infection du serveur
+* Ajout de fichiers contaminés directement sur le serveur
 
 
 
@@ -36,6 +38,8 @@
 ### Echange des données du front end et de l'API en HTTP
 * Le front end est hébergé chez Netify qui fournit une connexion sécurisé HTTPS.
 * L'API est en HTTPS mais avec un certificat auto signé par mes soins.
+### Infection du serveur
+* Mise en place de clamav
  
 
 
