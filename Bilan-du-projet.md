@@ -29,9 +29,13 @@ Nous souhaitons juste mettre en avant le fait que le projet a été réalisé pa
 En terme d'interactions, l'entente dans le groupe était tendue au début. Nous étions deux à travailler, mais au coaching nous nous retrouvions à quatre. Cela a duré deux-trois semaines, nous espérions juste (Jarod et moi) qu'ils se mettent au travail par la suite.
 Au fûr et à mesure, un des élèves n'a plus donné de signes de vie et le second a décidé d'arrêter le projet
 
-Cela a au début, tendu l'athmosphère. Par la suite, j'ai remarqué que j'étais personnelement beaucoup plus concentré sur le projet. Le fait d'être deux personnes motivées m'a boosté et permis de me reconcentrer sur le projet.
+Cela a au début, tendu l'athmosphère. Par la suite, j'ai remarqué que j'étais personnellement beaucoup plus concentré sur le projet. Le fait d'être deux personnes motivées m'a boosté et permis de me reconcentrer sur le projet.
 
 En terme de mesure, je ne pense pas qu'il y ai grand chose à faire à ce niveau la. Malheureusement, on ne peut pas obliger une personne à travailler si elle n'en a pas l'envie.
+
+### Avis [Jarod]
+
+La communication a été fluide en partie du au faite que nous étions que deux. Nous communiquions très régulièrement par message sur teams pour donnée des nouvelles de notre avancement, des différentes remarque et des questions. Nous tavaillons aussi souvent ensemble par vocal sur teams ce qui m'a permis de ne pas rester bloqué sur les choses que je ne comprenais pas. En terme d'amélioration je ne vois pas grand chose, nous avons tout les deux fait de notre mieux mais c'est vrai que personnellement je n'ai pas beaucoup utiliser l'outil trello en partie du au faite que nous étions que deux.
 
 ## Bilan de l'utilisation de Git
 
