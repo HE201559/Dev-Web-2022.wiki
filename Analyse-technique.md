@@ -288,7 +288,7 @@ React permettant d'intégrér code et CSS dans la même page en utilisant le fra
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+<a href="https://ibb.co/r2D2WYC"><img src="https://i.ibb.co/r2D2WYC/architechture.jpg" alt="architechture" border="0"></a><br>
 
 L'entièreté du frontend du site se trouve dans le dossier client. Dans ce dossier, se trouve le dossier src, qui va contenir des sous dossiers (par exemple img, components). Ces sous dossiers seront les filaments, les pages de notre site, qui une fois mis ensemble, formeront notre site web.
 Il contient également le fichier app.js qui permet le lancement de l'application web
