@@ -90,4 +90,6 @@ Nous avons donc pris en compte cette remarque afin de conceptualiser le site com
 ## Structure du site  
 La seule contrainte graphique est que l'ergonomie du site doit pousser celui-ci à être simple d'utilisation. Au niveau des couleurs, le site doit être un site vivant, mais professionnel, Une remarque importante est que celui-ci reste dans une ambiance "zen".
 
+En terme de CSS, nous utilisons Bootstrap et n'avons donc pas de feuilles de styles externes mis à part celle de App.js pour que l'affichage s'adapte à la taille des écrans
+
 
