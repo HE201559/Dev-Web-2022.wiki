@@ -26,7 +26,7 @@ Le public cible de notre site est très vaste, il regroupe toute personne voulan
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au gestionnaire de collection](https://gestionnaire-collection.netlify.app/)
 
 
 
