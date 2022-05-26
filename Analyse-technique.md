@@ -282,7 +282,7 @@ De plus, il peut s'implétenter selon un "design pattern 7 in 1". Divisé en 7 d
 
 [RECTIFICATION]
 
-De basee, nous voulions utiliser SASS, sauf que nous nous sommes retrouvés à deux au lieu de 4, et la personne connaissant SASS et sensée nous introduire à ce framework a décidé d'arrêter le projet.
+De base, nous voulions utiliser SASS, sauf que nous nous sommes retrouvés à deux au lieu de 4, et la personne connaissant SASS et sensée nous introduire à ce framework a décidé d'arrêter le projet.
 React permettant d'intégrér code et CSS dans la même page en utilisant le framework Bootstrap, nous avons décidé de nous rediriger vers cette technologie 
 
 
