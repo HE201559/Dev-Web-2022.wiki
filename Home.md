@@ -74,4 +74,4 @@ Cet outil nous permettra de connaître le temps global passé sur le projet, mai
 
 ## Autres outils
 
-Postman pour tester les requêtes API.
+Postman pour tester les requêtes API ainsi que générer les tests d'intégration
