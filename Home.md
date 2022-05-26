@@ -34,8 +34,7 @@ Le public cible de notre site est très vaste, il regroupe toute personne voulan
 
 * [Gestionnaire de tâches](https://trello.com/b/aherZsqA/projetweb-2022)
 * [Gestionnaire de temps](https://clockify.me/tracker)
-* [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+* [Vidéo de présentation du projet final](https://www.youtube.com/watch?v=Ei9NLYKR1Jk)
 
 # Organisation du groupe
 
