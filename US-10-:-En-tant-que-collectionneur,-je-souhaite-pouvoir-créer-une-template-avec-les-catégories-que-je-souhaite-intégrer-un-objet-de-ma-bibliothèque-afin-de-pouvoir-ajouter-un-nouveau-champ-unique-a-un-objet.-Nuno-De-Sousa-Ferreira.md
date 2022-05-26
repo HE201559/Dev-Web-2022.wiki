@@ -1,22 +1,19 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
 
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
 [Explication détaillée de la fonctionnalité]
 
-Cette fonctionnalité permet à un utilisateur connecté de créer une template pour la description des objets qui seront dans une bibliothèque.
-L'utilisateur pourra ainsi intégrer toutes les catégories descriptives qu'il veut pour cette bibliothèque en particulier et lors de l'ajout d'un objet, aura accès à tous les champs préétablis.
-L'ajout de template se fera via un bouton "Template" au sein d'une bibliothèque. 
+Cette fonctionnalité permet à un utilisateur connecté de créer une template pour la description d'un objets qui est dans une bibliothèque.
+L'utilisateur pourra ainsi intégrer toutes les catégories descriptives qu'il veut pour un objet en particulier.
+L'ajout de template se fera via un bouton "Template" au sein d'un objet. 
 
 ![Maquette ajout ](https://i.postimg.cc/hGC1F7mL/275592586-940741149826822-9033719064455444996-n.png)
 
-En remplissant la case et en confirmant avec le bouton, on verra que cet élement descriptif apparaît en dessous.
+En remplissant la case et en confirmant avec le bouton, on verra que cet élément descriptif apparaît en dessous.
 
 ![Maquette ajout élem](https://i.postimg.cc/Y2T8qgs8/275641931-705951247094516-7943209353256200807-n.png)
-
-Une case pour décider l'ordre des éléments est à prévoir aussi. 
+ 
 L’intégration de cette UserStory nécessite l’existence de bibliothèque.
 
 
@@ -26,28 +23,25 @@ L’intégration de cette UserStory nécessite l’existence de bibliothèque.
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Un bouton fonctionnel "Template" est présent sur la page.
+* Un bouton fonctionnel "Template" est présent sur la page de l'objet.
 
 * Lorsque la template est utilisable lors de l'ajout d'objet.
 
-* Une fois un objet ajouté, que les éléments préremplis dans la template s'affichent correctement.
+* Une fois la template d'un objet ajouté les éléments de la template s'affichent correctement.
 
-* Lorsque l'utilisateur clique sur le bouton "Template", il est renvoyé vers un formulaire lui demandant d'ajouter les éléments descriptifs des objets.
+* Lorsque l'utilisateur clique sur le bouton "Template", il est renvoyé vers un formulaire lui demandant d'ajouter les éléments descriptifs de l'objet.
 
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
 * Le client a testé lui-même la US et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
 * Le code de l'US est bien commenté
-* ... ]
+
 
 
 # Apparence / Layout
@@ -66,6 +60,8 @@ L'utilisateur doit avoir un compte, être connecté et avoir créer une biblioth
 ## Utilisation de l'API
 
 L'API sera sollicité pour l’utilisation de la DB.
+* /ajoutModele/:idObjet
+* /findChampsPersos
 
 ## Librairies
 
@@ -73,16 +69,17 @@ Cette US nécessitera la librairie React.
 
 ## Impact sur la DB
 
-La db sera utilisée en lecture et écriture dans la table "tb_Objets".
+La db sera utilisée en lecture et écriture dans la table "tb_Modeles" créé pour l'US.
+
 
 # Découpage en tâches
 
-* Ajout d'un bouton dans l'onglet de la bibliothèque lié à la création de Template
+* Ajout d'un bouton dans la carte de l'objet pour la création de Template
 
 * Création du pop-up et du formulaire
 
 * Enregistrement des données dans la DB
 
-* Test en tout genre
+* Tout s'affiche correctement
 
 + Estimation du temps de réalisation: 10 à 15 heures
