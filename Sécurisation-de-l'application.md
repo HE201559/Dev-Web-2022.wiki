@@ -94,6 +94,7 @@ https://ec.europa.eu/info/law/law-topic/data-protection/reform/rules-business-an
 
 # Bilan
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+La sécurisation est suffisante pour bloquer la majorité (ou du moins les détecter) des attaques possibles. Il faut cependant évidemment se mettre à jour avec les failles possibles
+La mise à jour automatique de clamav permet de bloquer les virus au fûr et à mesure que les failles sont détectées
 
 
