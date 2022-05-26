@@ -18,3 +18,13 @@ Il permet également plusieurs choses :
 * https inclus 
 * modification du nom de domaine possible
 * Intégration continue (ici parametrés pour qu'un déploiement se fasse à chaque push sur la branche déploiement du github)
+
+## Backend
+
+Le backend est déployé avec l'image docker officiel de node sur les VPS donné a disposition dans le cadre du cours d'adminisatration des réseaux II.
+
+Une sécurisation HTTPS a été implémenté avec un certificat auto signé.
+
+Voici le lien pour ce dernier : https://176.96.231.198:5000/
+
+La configuration du docker file est disponible [ici](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/deployment/gestionnaire/Dockerfile) .
