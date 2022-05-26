@@ -109,3 +109,6 @@ De l'autre côté, j'ai fait tout mon possible pour que le projet aboutisse et j
 
 Je suis également très content de la bonne humeur au sein de l'équipe. Nous nous sommes retrouvés au fil du temps et finalement assez rapidement, à deux. Cela a légèrement plombé le moral mais nous avons su relativiser et se reconcentrer sur le travail à fournir pour présenter un projet dont nous sommes fier
 
+### Bilan personnel [Jarod]
+
+Ce projet n'aura pas été de tout repos. La première difficulté fut d'apprendre les technologies par soit même, ce temps d'apprentissage m'a valu de devoir commencer à travailler sur le projet en retard par apport à mon binôme. J'ai souvent eu l'impression lors des coachings d'être pointer des doigts comme la personne qui travaille le moins du binôme alors que dans la réalité se n'était pas le cas. Les deuxièmes difficultés fut d'être que deux malgré ça nous avons réussi à réaliser un site web dont je pense nous pouvons être fier et que je me vois utiliser personnellement. Ce projet m'aura appris l'importance de la communication et l'utilité d'outils comme GitHub et Trello. Je suis reconnaissant à ce projet pour m'avoir appris des choses qui me seront essentiels de connaitre lors de mon future voyage dans le monde du travaille.   
