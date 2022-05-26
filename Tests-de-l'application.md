@@ -10,6 +10,8 @@ J'ai utilisé Postman car c'est un outil avec lequel l'on peut créer sans trop 
 
 Postman permet également de générer des tests et ensuite de les exporter au format JSON afin de les ajouter dans le code de l'application
 
+Une démonstration de ces tests a été montrée est expliquée lors d'un coaching avec Monsieur Van Dormael
+
 ## Tests unitaires : Bilan
 
 [A indiquer : 
@@ -20,7 +22,7 @@ Postman permet également de générer des tests et ensuite de les exporter au f
 - Le lien vers le code des tests en question
 ]
 
-## Tests d'intégration : Bilan 
+## Tests d'intégration [Florian Degives] : Bilan 
 
 Ce scénario contient 4 parties : 
 
