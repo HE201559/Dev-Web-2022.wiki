@@ -37,7 +37,7 @@ Pour l'instant, nous n'en avons eu que un seul, lors de la proposition de projet
 |--------------|-----------------------|--------------------|
 |  7 février   | Généralités du projet | Acceptation client |
 |  4 mai       | Avancement du projet  |   Voir ci-dessous  |
-| 20 mai       | Présentation projet   |                    |
+| 20 mai       | Présentation projet   |   Voir ci-dessous  |
 
 Compte rendu du 7 février : 
 
@@ -52,6 +52,16 @@ Mieux si possibilité d'intégrer une image pour les objets (prévu mais pas enc
 
 Visuel des formulaires à revoir 
 
+Compte rendu du 20 mail : 
+
+Le client est content du rendu de l'application, le visuel lui convient beaucoup mieux et il apprécie globalement l'entièreté du site
+Il explique aussi que l'utilisation est assez simple et intuitive
+Il apprécie également le calcul des bénéfices (ou pertes) par rapport à sa collection car de base il le fait sur papier (quand il n'oublie pas de noter)
+
+Le seul petit bémol est que dans cette version de l'application, il n'est pas encore possible d'ajouter des images (je lui ai montré ce que ça pouvait donner et il apprécie mettre une image sur une carte ou un objet)
+
+Mis à part cela, le client est content du rendu global du gestionnaire de collection et m'a dit qu'il pourrait totalement l'utiliser
+
 
 # [Backlog](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/Backlog)
 
@@ -59,14 +69,21 @@ Visuel des formulaires à revoir
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+Le fait de gérer une collection de fait en général dans une ambiance calme, relaxante.
+Le but de ce site est donc de fournir une utilisation simple (axée utilisateur), tout en fournissant une ambiance calme
+La navigation est simple et intuitive (commentaire du client), et "il ne faut pas passer par 40 étapes pour pouvoir commencer à gérer ses collections"
+L'utilisateur a le choix sur beaucoup de choses.
+
+Un piste d'amélioration que nous n'avons hélas pas eu le temps de mettre en place est la modification des données ( par exemple changer le nom de sa bibliothèque )
+
+En terme de tests d'utilisation, un test a été fait par Mr Van Dormael ainsi que notre client
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Nous n'avions que très peu de restrictions au niveau du design, la seule chose demandée était une ambiance "calme" 
+Nous avons donc pris en compte cette remarque afin de conceptualiser le site comme demandé 
 
 ## Structure du site  
-![Structure du site](https://i.ibb.co/grDHjwD/Structure-Site.png)
-La seule contrainte graphique est que l'ergonomie du site doit pousser celui-ci à être simple d'utilisation. Au niveau des couleurs, le site doit être un site vivant, mais professionnel.
+La seule contrainte graphique est que l'ergonomie du site doit pousser celui-ci à être simple d'utilisation. Au niveau des couleurs, le site doit être un site vivant, mais professionnel, Une remarque importante est que celui-ci reste dans une ambiance "zen".
 
 
