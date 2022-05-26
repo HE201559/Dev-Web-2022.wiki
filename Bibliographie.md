@@ -10,6 +10,8 @@
 ## Bootstrap
 [Formation Boostrap](https://openclassrooms.com/fr/courses/7542506-creez-des-sites-web-responsives-avec-bootstrap-5)<br>
 ## MariaDB
+[MariaDB documentation](https://mariadb.org/documentation/)<br>
+[HeidiSql](https://www.heidisql.com/)<br>
 ## Autres
 [Netlify video](https://www.youtube.com/watch?v=zCpOq9b8XIs)<br>
 [Netlify doc](https://docs.netlify.com/)<br>
