@@ -13,6 +13,7 @@
 ### les serveurs (Front end, API et DB)
 * Connection au serveur.
 * Spam pour créé un déni de service.
+* Echange des données du front end et de l'API en HTTP.
 ### La DB
 * Spam de la DB pour si connecter.   
 
@@ -32,6 +33,10 @@
 * Création d'un utilisateur remote qui n'a que les droits necessaire pour le bon fonctionnement de l'API.
 * Mot de passe fort.
 * Mise en place de Fail2ban.
+### Echange des données du front end et de l'API en HTTP
+* Le front end est hébergé chez Netify qui fournit une connexion sécurisé HTTPS.
+* L'API est en HTTPS mais avec un certificat auto signé par mes soins.
+ 
 
 
 ## Suivi de la sécurisation
@@ -40,7 +45,8 @@ Nous utilisons Docker ce qui permet d'isoler chaque service, nous nous connecton
 
 # Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Pour la validation de la sécurité nous effectuons un scan avec l'outils Clamav qui est un logiciel anti-virus open source financé par Cisco.
+Il nous permet de scanner le VPS pour vérifier qu'aucun fichier malveillant y est présent. Pour tester Clamav nous avons créé un fichier "clamav.txt" et y avons écrit "X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*", ce fichier fut directement supprimer. 
 
 # Cadre légal
 
