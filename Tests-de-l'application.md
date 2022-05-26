@@ -4,6 +4,8 @@
 
 ### Tests d'intégration :  
 
+[Florian Degives]
+
 Pour les tests d'intégration, nous avons utilisé Postman afin de créer un scénario partant de la création de compte d'un utilisateur.
 
 J'ai utilisé Postman car c'est un outil avec lequel l'on peut créer sans trop de difficultés des scénarios. Une fois appuyé sur "RUN", les tests s'exécutent automatiquement et il est possible d'avoir des réponses détaillées des requêtes faites vers l'API.
