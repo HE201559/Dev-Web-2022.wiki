@@ -17,15 +17,25 @@
 * Divulgation de mot de passe.
 ### les serveurs (Front end, API et DB)
 * Connection au serveur.
-* Spam pour créé un déni de service 
+* Spam pour créé un déni de service.
 ### La DB
 * Spam de la DB pour si connecter.   
 
 Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
-* Divulgation de mot de passe dans le code.
- *  Mot de passe remplacer par des asterisks. 
+### Divulgation de mot de passe dans le code
+*  Mot de passe remplacer par des asterisks. 
+### Connection au serveur
+* Changement du port SSH du serveur.
+* Connexion en SSH uniquement avec la clé public.
+* Mise en place d'un par-feu.
+* Mise en place de Fail2ban.
+### Spam pour créé un déni de service
+* Mise en place de Fail2ban.
+### Spam de la DB pour si connecter
+* Mot de passe fort.
+* Mise en place de Fail2ban.
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
