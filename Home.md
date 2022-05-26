@@ -42,6 +42,10 @@ Pour l'instant, nous nous regroupons sur Teams une fois par semaine (samedi apr�
 
 Pour le reste du travail, nous travaillons pour l'instant chacun de notre coté. Nous verrons par la suite s'il est nécessaire de mettre en place des séances en groupe pour la motivation de chacun
 
+### Mise à jour : 
+
+Nous avons programmée avec Jarod des après midi de travail les samedis après midi en général pour mettre notre état d'avancement en commum. Pour le reste, nous avons travaillé de notre coté quand nous avions du temps disponible
+
 
 # Outils utilisés
 
