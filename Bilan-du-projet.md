@@ -73,14 +73,14 @@ Nous avons utilisé Clockify tout au long de notre projet et les rapports sont d
 | Wiki          |      10h   | 5h         |           |            |
 | Testing       |      3h    | ...        |           |            |
 | **Total**     |      85h   |**130h**    |           |            |  
-              [Florian](15H non comptabilisées clockify expliquées ci-dessous)
+              [Florian]( 85 + 15H non comptabilisées clockify expliquées ci-dessous)
 
 
 ### Remarques [Florian]
 
-Je tiens simplement à signaler que l'apprentissage s'est fait en codant le projet, je n'ai pas suivi de formations à la lettre, mais j'ai eu recours à des point spécifiques de certaines formations quand j'en avais besoin pour l'avancement.
+Je tiens simplement à signaler que l'apprentissage s'est fait en codant le projet, je n'ai pas suivi de formations à la lettre, c'est pour cela que les heures d'apprentissages sont à 0, mais j'ai eu recours à des point spécifiques de certaines formations quand j'en avais besoin pour l'avancement.
 
-Les coachings ne sont pas comptabilisés dans le projet et je compte également une quinzaine d'heures non comptabilisées lorsque je travaillais sur le site web pendant l'attente du passage au coaching
+Les coachings ne sont pas comptabilisés dans le projet et je compte également une quinzaine d'heures non comptabilisées lorsque je travaillais sur le site web pendant l'attente du passage au coaching ou les corrections post-coaching
 
 
 ## Rapport Clockify  
