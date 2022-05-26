@@ -57,9 +57,9 @@ Nous avons utilisé Clockify tout au long de notre projet et les rapports sont d
 | Rédaction US  |      6h    | 10 h       |           |            |
 | Implem US     |      56h   | 20 h       |           |            |
 | Tâche techn.  |      10h   | 30 h       |           |            |
-| Wiki          |      11h30 | 5h         |           |            |
+| Wiki          |      13h30 | 5h         |           |            |
 | Testing       |      3h    | ...        |           |            |
-| **Total**     | 86h30 +15h |**130h**    |           |            |  
+| **Total**     | 88h30 +15h |**130h**    |           |            |  
               [Florian]( 86h30 + 15H non comptabilisées clockify expliquées ci-dessous)
 
 
