@@ -59,8 +59,8 @@ Nous avons utilisé Clockify tout au long de notre projet et les rapports sont d
 | Tâche techn.  |      10h   | 30 h       |           |            |
 | Wiki          |      11h30 | 5h         |           |            |
 | Testing       |      3h    | ...        |           |            |
-| **Total**     |      86h30 |**130h**    |           |            |  
-              [Florian]( 85 + 15H non comptabilisées clockify expliquées ci-dessous)
+| **Total**     | 86h30 +15h |**130h**    |           |            |  
+              [Florian]( 86h30 + 15H non comptabilisées clockify expliquées ci-dessous)
 
 
 ### Remarques [Florian]
