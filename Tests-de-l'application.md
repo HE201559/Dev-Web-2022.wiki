@@ -51,9 +51,11 @@ Voici le lien vers la page de test :
 
 # Tests individuels
 
-## Etudiant 1
+## Florian Degives
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+
+J'ai réalisé les test d'intégration, ceux-ci couvraient 4 US différentes, les détails de ces tests sont ceux expliqués au dessus
+
+[Tests d'intégration](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/main/gestionnaire/tests%20int%C3%A9gration/Tests%20integration.postman_collection.json)
 
