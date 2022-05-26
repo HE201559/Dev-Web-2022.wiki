@@ -31,6 +31,8 @@ Au fûr et à mesure, un des élèves n'a plus donné de signes de vie et le sec
 
 Cela a au début, tendu l'athmosphère. Par la suite, j'ai remarqué que j'étais personnellement beaucoup plus concentré sur le projet. Le fait d'être deux personnes motivées m'a boosté et permis de me reconcentrer sur le projet.
 
+La communication était simple et efficace. Elle se composait d'appels et messages Teams. Nous discutions évidemment lors des coachings également
+
 En terme de mesure, je ne pense pas qu'il y ai grand chose à faire à ce niveau la. Malheureusement, on ne peut pas obliger une personne à travailler si elle n'en a pas l'envie.
 
 ### Avis [Jarod]
