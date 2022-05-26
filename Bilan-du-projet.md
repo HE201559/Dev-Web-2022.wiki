@@ -73,7 +73,7 @@ Nous avons utilisé Clockify tout au long de notre projet et les rapports sont d
 | Wiki          |      10h   | 5h         |           |            |
 | Testing       |      3h    | ...        |           |            |
 | **Total**     |      85h   |**130h**    |           |            |  
-              (15H non comptabilisées clockify expliquées ci-dessous)
+              [Florian](15H non comptabilisées clockify expliquées ci-dessous)
 
 
 ### Remarques [Florian]
