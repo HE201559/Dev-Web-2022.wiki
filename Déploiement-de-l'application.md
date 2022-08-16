@@ -1,4 +1,4 @@
-# second session update
+# Seconde session
 # Choix du serveur d'hébergement
 
 * **Nom de domaine**: Le nom de domaine a été acheté chez OVHcloud car c'est dernier fournisse un nom facilement et ne sont pas très cher (1,20€ la première année pour l’adresse [ucollect.fun](ucollect.fun)).
@@ -41,7 +41,7 @@ Voici le lien pour ce dernier : https://whale-app-k7hlb.ondigitalocean.app/
 
 **Note**: Étant donné que ce GitHub ne m’appartient pas j'ai du en créé un nouveau pour pouvoir transmettre le code a DigitaleOcean, mais ces deux GitHub sont exactement pareil.
 
-#Prmemière session
+# Première session
 # Choix du serveur d'hébergement
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
