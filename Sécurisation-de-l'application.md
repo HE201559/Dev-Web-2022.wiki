@@ -2,6 +2,7 @@
 # Mise à jour seconde session
 **Voici les point qui ont changé par apport à la première session**:
 1. Le Frontend est équipé d'un certificat SSL créé avec ZeroSSL et lier avec le domaine ucollect.fun .
+2. Le Backend est équipé d'un certificat SSL créé automatiquement par DigitalOcean.
 2. Il est uniquement possible de se connecter en root a la DB via un tunnel SSH et ça clé RSA associée(comme pour la première session tout les VPS exige leurs clé RSA associé pour s'y connecter).
 3. Les information utilisateur stocker localement sont à présent crypter.
 
