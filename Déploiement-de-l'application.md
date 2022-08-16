@@ -14,24 +14,32 @@
 
 ## Frontend 
 
-Le frontend est déployé à l'aide de [Netlify](https://app.netlify.com)
-C'est un service permettant d'héberger de base des sites webs statiques. 
-Pour le déploiement, il se fait via le github. Netlify interroge notre github pour avoir accès au code, nous devons indiquer le chemin vers le folder client (ici gestionnaire/client) pour que le site puisse faire le déploiement
+Le Frontend est déployer sur le VPS de OVHCloud Grace a ces technologies: React, NGINX et ZeroSSL.
 
-Il permet également plusieurs choses : 
-* https inclus 
-* modification du nom de domaine possible
-* Intégration continue (ici parametrés pour qu'un déploiement se fasse à chaque push sur la branche déploiement du github)
+Les étapes de déploiement initial ont été:
+1. Acheter le nom de domaine [ucollect.fun](ucollect.fun).
+2. Généré un certificat SSL pour NGINX gratuit de 90 jours avec ZeroSSL.
+3. Compilation du Frontend React.
+4. Envoyer le Fontend compilé et les clés SSL sur le VPS avec la commande `scp`.
+5. Installation et configuration de NGINX avec les clés SSL.
+6. Mettre le Frontend compilé dans le dossier NGINX.
+
+Les étapes de mise a jour du Frontend sont:
+1. Compilation du Frontend React.
+2. Envoyer le Fontend compilé sur le VPS avec la commande `scp`.
+3. Mettre le Frontend compilé dans le dossier NGINX.
+4. Redémarrer NGINX.
+
 
 ## Backend
 
-Le backend est déployé avec l'image docker officiel de node sur les VPS donné a disposition dans le cadre du cours d'adminisatration des réseaux II.
+Le backend est déployé de manière complètement automatisé en utilisant l'`apps` nodejs sur DigitalOcean, une fois qu'un code est `push` sur GitHub, le serveur ce met automatiquement à jour.  
 
-Une sécurisation HTTPS a été implémenté avec un certificat auto signé.
+Une sécurisation HTTPS est implémenté par défaut automatiquement.
 
-Voici le lien pour ce dernier : https://176.96.231.198:5000/
+Voici le lien pour ce dernier : https://whale-app-k7hlb.ondigitalocean.app/
 
-La configuration du docker file est disponible [ici](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/deployment/gestionnaire/Dockerfile) .
+**Note**: Étant donné que ce GitHub ne m’appartient pas j'ai du en créé un nouveau pour pouvoir transmettre le code a DigitaleOcean, mais ces deux GitHub sont exactement pareil.
 
 #Prmemière session
 # Choix du serveur d'hébergement
