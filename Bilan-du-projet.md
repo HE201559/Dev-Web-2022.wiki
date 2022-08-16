@@ -1,5 +1,8 @@
+# Seconde session
+**Lien vers le Trello** : https://trello.com/b/3nyu4ICO/gestion-biblioth%C3%A8que-second-sess
+**Lien vers le Clockify**:**
+1. [Total d'heure](https://app.clockify.me/shared/62fbdfd27ce4ca169f8195ff)
 # Bilan de la web app réalisée
-
 [Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
 
 En grande majorité, et compte tenu de la situation de notre "équipe", le projet s'est très bien déroulé. Les fonctionnalités permettant le bon fonctionnement du site web sont terminées et implémentées. Il y a de petites lacunes au niveau des fonctionnalités secondaires mais cela n'impacte absolument pas le fonctionnement du site
