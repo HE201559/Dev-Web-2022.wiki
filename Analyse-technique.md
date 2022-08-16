@@ -1,3 +1,21 @@
+# Seconde session
+## Base de données
+**Voici sont schéma**:
+
+
+## Structure pour Template:
+
+### Table tb_Template:
+* La clé primaire est id_Template qui permet de donné un identifiant unique, auto incrémenter.
+* La clé étrangère id_Bibli est liée à la clé primaire de tb_UsersBiblio.biblioId et est configurée en cascade.
+* nom_Template contient le nom de la Template.  
+
+### Table tb_DonneesTemplate:
+* La clé étrangère est idObjet est liée à la clé primaire de tb_Bibliotheque.idObjet et est configurée en cascade.
+* La clé étrangère id_Template est liée à la clé primaire de tb_Template.id_Template et est configurée en cascade.
+* donneesTemplate contient la donnée de liée à la bibliothèque et à l'objet. 
+
+# Première session
 # Architecture 
 
 
