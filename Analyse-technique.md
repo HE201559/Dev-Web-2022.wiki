@@ -1,6 +1,7 @@
 # Seconde session
 ## Base de données
 **Voici sont schéma**:
+![DiagramDB](https://user-images.githubusercontent.com/92374656/185138506-a20d6e06-188f-4052-af5a-d779cf96f415.png)
 
 
 ## Structure pour Template:
