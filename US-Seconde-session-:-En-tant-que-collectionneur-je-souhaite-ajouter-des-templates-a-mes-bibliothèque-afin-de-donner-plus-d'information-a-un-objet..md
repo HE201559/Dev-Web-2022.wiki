@@ -49,7 +49,6 @@ Cette US nécessitera la librairie React et react-bootstrap pour le Frontend et 
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
 * Lecture et écriture sur les tables tb_Template et tb_DonneesTemplate
 * Lecture sur les tables tb_Bibliotheque et tb_UsersBiblio
 * Plus d'info [ici](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/Analyse-technique#structure-pour-template).
@@ -64,4 +63,4 @@ Cette US nécessitera la librairie React et react-bootstrap pour le Frontend et 
 * Créer les requête API pour l'affichage des données de template à aux objets.
 * Ajouter les templates dans le formulaire d'ajout d'objet.
 
-+ Estimation du temps de réalisation
++ Estimation du temps de réalisation: 30 heures
