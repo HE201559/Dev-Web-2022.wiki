@@ -9,21 +9,21 @@ L'objectif est que le site web soient pratique pour tout les collectionneurs que
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
-
-
 
 ## Validations fonctionnelles spécifiques à la US
 
 * Une template peut être ajoutée à une bibliothèque depuis un formulaire d'ajout de templates.
 * Les objets déjà présent dans une bibliothèque peuvent recevoir la nouvelle template avec une donnée de template.
-* Le formulaire d'ajout d'objet contient les templates ajoutées à la bibliothèque pour pouvoir ajouter des données de template lors de l'ajout d'un objet. 
+* Le formulaire d'ajout d'objet contient les templates ajoutées à la bibliothèque pour pouvoir ajouter des données de template lors de l'ajout d'un objet.
+* Pour les objets qui ont une ou plusieurs template(s) et donnée(s) de template, ces données doivent être visible depuis la page `collection`.  
 * Le collectionneur ne peut pas ajouter une template sans nom.
 
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+L'US est atteint par un collectionneur depuis la page `collection`, sur cette page se trouve le bouton `Ajouter une template` qui permet tout la partie d'ajout d'une template et d'ajout de données de template aux objets déjà ajoutées ainsi que de les afficher.
+
+Juste à coté du bouton `Ajouter une template` se trouve le bouton `Ajouter un objet` qui contient le(s) template(s) dans sont formulaire si la bibliothèque sélectionner en contient.
 
 ## Maquettes
 
