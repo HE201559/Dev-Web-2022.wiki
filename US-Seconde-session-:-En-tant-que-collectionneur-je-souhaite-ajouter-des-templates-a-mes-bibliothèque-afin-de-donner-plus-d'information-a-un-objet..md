@@ -37,20 +37,31 @@ L'utilisateur doit avoir un compte (être collectionneur), être connecté et av
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* /ajoutTemplate
+* /ajoutDonneesTemplate
+* /findBiblioCollectionPossedee/id_Bibli pour l'id des l'objets à ajouter une donnée de template (page Template)
+* /findAllBiblioCollection pour avoir l'id de l'objet à ajouter une donnée de template (page AjoutObjet)
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+Cette US nécessitera la librairie React et react-bootstrap pour le Frontend et mysql et express pour le Backend.
+
 
 ## Impact sur la DB
 
 [Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+* Lecture et écriture sur les tables tb_Template et tb_DonneesTemplate
+* Lecture sur les tables tb_Bibliotheque et tb_UsersBiblio
+* Plus d'info [ici](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/Analyse-technique#structure-pour-template).
+
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+* Créer la page Template.
+* Créer les tables dans la DB.
+* Créer les requête API pour l'ajout d'une template à une bibliothèque.
+* Créer les requête API pour l'ajout d'une donnée de template à un objet.
+* Créer les requête API pour l'affichage des données de template à aux objets.
+* Ajouter les templates dans le formulaire d'ajout d'objet.
 
 + Estimation du temps de réalisation
