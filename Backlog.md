@@ -12,6 +12,8 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
+**Seconde session:** [US Seconde session : En tant que collectionneur je souhaite ajouter des templates a mes bibliothèque afin de donner plus d'information a un objet.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-Seconde-session-:-En-tant-que-collectionneur-je-souhaite-ajouter-des-templates-a-mes-biblioth%C3%A8que-afin-de-donner-plus-d'information-a-un-objet.)
+
 1. [En tant que visiteur, je souhaite pouvoir créer un profil (s'inscrire) afin de pouvoir créer des bibliothèques. ](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-1-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-cr%C3%A9er-un-profil-(s'inscrire)-afin-de-pouvoir-cr%C3%A9er-des-biblioth%C3%A8ques.) 
 2. [En tant que visiteur, je souhaite pouvoir me connecter à mon profil afin d’avoir accès à mes bibliothèques.](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-2-:-En-tant-qu'utilisateur,-je-souhaite-pouvoir-me-connecter-%C3%A0-mon-profil-afin-d%E2%80%99avoir-acc%C3%A8s-%C3%A0-mes-biblioth%C3%A8ques.) 
 3. [En tant que collectionneur, je souhaite pouvoir créer une bibliothèque afin de gérer une collection. Florian Degives](https://github.com/HE201559/Gestion-Collection-DevWeb3/wiki/US-3-:-En-tant-que-collectionneur,-je-souhaite-pouvoir-cr%C3%A9er-une-biblioth%C3%A8que-afin-de-g%C3%A9rer-une-collection.-Florian-Degives)
