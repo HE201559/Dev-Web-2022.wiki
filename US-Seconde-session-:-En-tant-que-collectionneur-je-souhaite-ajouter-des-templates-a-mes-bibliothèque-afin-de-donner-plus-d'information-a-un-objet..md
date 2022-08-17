@@ -63,4 +63,4 @@ Cette US nécessitera la librairie React et react-bootstrap pour le Frontend et 
 * Créer les requête API pour l'affichage des données de template à aux objets.
 * Ajouter les templates dans le formulaire d'ajout d'objet.
 
-+ Estimation du temps de réalisation: 30 heures
++ Estimation du temps de réalisation: 20 heures
