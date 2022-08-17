@@ -27,8 +27,12 @@ Les étapes de déploiement initial ont été:
 Les étapes de mise a jour du Frontend sont:
 1. Compilation du Frontend React.
 2. Envoyer le Fontend compilé sur le VPS avec la commande `scp`.
-3. Mettre le Frontend compilé dans le dossier NGINX.
-4. Redémarrer NGINX.
+3. Se connecter en SSH au VPS.
+4. Mettre le Frontend compilé dans le dossier NGINX.
+5. Redémarrer NGINX.
+
+
+Toutes ces commandes peuvent être trouvées [ici](https://github.com/HE201559/Gestion-Collection-DevWeb3/blob/jarod-deployment/gestionnaire/client/commandes.sh).
 
 
 ## Backend
