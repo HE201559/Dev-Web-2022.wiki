@@ -13,7 +13,7 @@ L'objectif est que le site web soient pratique pour tout les collectionneurs que
 ## Validations fonctionnelles spécifiques à la US
 
 * Une template peut être ajoutée à une bibliothèque depuis un formulaire d'ajout de templates.
-* Les objets déjà présent dans une bibliothèque peuvent recevoir la nouvelle template avec une donnée de template.
+* Les objets déjà présent dans une bibliothèque peuvent recevoir la nouvelle template avec une donnée de template, le choix en reviens au collectionneur via un popup.
 * Le formulaire d'ajout d'objet contient les templates ajoutées à la bibliothèque pour pouvoir ajouter des données de template lors de l'ajout d'un objet.
 * Pour les objets qui ont une ou plusieurs template(s) et donnée(s) de template, ces données doivent être visible depuis la page `collection`.  
 * Le collectionneur ne peut pas ajouter une template sans nom.
@@ -33,7 +33,7 @@ Juste à coté du bouton `Ajouter une template` se trouve le bouton `Ajouter un 
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+L'utilisateur doit avoir un compte (être collectionneur), être connecté et avoir créer une bibliothèque.
 
 ## Utilisation de l'API
 
