@@ -1,6 +1,3 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
 
@@ -17,14 +14,6 @@ L'objectif est que le site web soient pratique pour tout les collectionneurs que
 
 
 ## Validations fonctionnelles spécifiques à la US
-
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 * Une template peut être ajoutée à une bibliothèque depuis un formulaire d'ajout de templates.
 * Les objets déjà présent dans une bibliothèque peuvent recevoir la nouvelle template avec une donnée de template.
