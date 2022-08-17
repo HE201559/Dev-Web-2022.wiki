@@ -27,7 +27,6 @@ Juste à coté du bouton `Ajouter une template` se trouve le bouton `Ajouter un 
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
 *Page template initial*:
 
 ![template1S](https://user-images.githubusercontent.com/92374656/185175563-d428d540-52a1-4cc5-8b89-3c0180164e0b.png)
@@ -36,7 +35,7 @@ Juste à coté du bouton `Ajouter une template` se trouve le bouton `Ajouter un 
 
 ![template2s](https://user-images.githubusercontent.com/92374656/185175811-6af1f0e4-3f6b-4bd9-9116-95c73896044f.png)
 
-*Page template popup si réponse du popup oui*:
+*Page template popup si réponse du popup est `oui`*:
 
 ![template3s](https://user-images.githubusercontent.com/92374656/185175969-1fbfdb62-b804-4b6b-9fec-07597a100ddb.png)
 
